@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: b61e9d8f8750660c7bb1da5a2709e2fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7137424895218941813
+    second: Napas_Cincin_0
+  - first:
+      213: -278989697957052752
+    second: Napas_Cincin_1
+  - first:
+      213: -1159299589854219602
+    second: Napas_Cincin_2
+  - first:
+      213: 4307027372096827982
+    second: Napas_Cincin_3
+  - first:
+      213: 7188800778555159690
+    second: Napas_Cincin_4
+  - first:
+      213: -7929636880358030152
+    second: Napas_Cincin_5
+  - first:
+      213: -3625645470441844164
+    second: Napas_Cincin_6
+  - first:
+      213: 6704322955150288094
+    second: Napas_Cincin_7
+  - first:
+      213: 232435298948222451
+    second: Napas_Cincin_8
+  - first:
+      213: 1882542837696198757
+    second: Napas_Cincin_9
+  - first:
+      213: -8407250306979743406
+    second: Napas_Cincin_10
+  - first:
+      213: 8722784212178173731
+    second: Napas_Cincin_11
+  - first:
+      213: -1276755483878038040
+    second: Napas_Cincin_12
+  - first:
+      213: 361428598478686062
+    second: Napas_Cincin_13
+  - first:
+      213: 5457673939530687742
+    second: Napas_Cincin_14
+  - first:
+      213: 5311614746291410822
+    second: Napas_Cincin_15
+  - first:
+      213: 6977311810213172354
+    second: Napas_Cincin_16
+  - first:
+      213: 7131949860751483825
+    second: Napas_Cincin_17
+  - first:
+      213: -5250205349989047243
+    second: Napas_Cincin_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Napas_Cincin_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 36
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ffd82602a3d0360800000000000000
+      internalID: 7137424895218941813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 34
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0beb64d0954d02cf0800000000000000
+      internalID: -278989697957052752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 32
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2bb7e4a2759efe0800000000000000
+      internalID: -1159299589854219602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 30
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4237b74392a5cb30800000000000000
+      internalID: 4307027372096827982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_4
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 28
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84f4de5830c3c360800000000000000
+      internalID: 7188800778555159690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_5
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 26
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b44c64354544f190800000000000000
+      internalID: -7929636880358030152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_6
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 24
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c325fc477ae1fadc0800000000000000
+      internalID: -3625645470441844164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_7
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 22
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4ea39e43a8a0d50800000000000000
+      internalID: 6704322955150288094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_8
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 20
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd02134ca6c93300800000000000000
+      internalID: 232435298948222451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_9
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 18
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568765b9cb2202a10800000000000000
+      internalID: 1882542837696198757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_10
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 16
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259bdaaa362735b80800000000000000
+      internalID: -8407250306979743406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_11
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 14
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ff343960e8d0970800000000000000
+      internalID: 8722784212178173731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_12
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 12
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5ea66e6ad084ee0800000000000000
+      internalID: -1276755483878038040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_13
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 10
+        width: 71
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e674df7356d040500800000000000000
+      internalID: 361428598478686062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_14
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 8
+        width: 75
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef422a1388d8dbb40800000000000000
+      internalID: 5457673939530687742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_15
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 6
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6871d683875a6b940800000000000000
+      internalID: 5311614746291410822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_16
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 4
+        width: 83
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284d4eebf1464d060800000000000000
+      internalID: 6977311810213172354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_17
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 2
+        width: 87
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b32df59c96c9f260800000000000000
+      internalID: 7131949860751483825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Cincin_18
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 0
+        width: 91
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342c0c0d068327b0800000000000000
+      internalID: -5250205349989047243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Napas_Cincin_0: 7137424895218941813
+      Napas_Cincin_1: -278989697957052752
+      Napas_Cincin_10: -8407250306979743406
+      Napas_Cincin_11: 8722784212178173731
+      Napas_Cincin_12: -1276755483878038040
+      Napas_Cincin_13: 361428598478686062
+      Napas_Cincin_14: 5457673939530687742
+      Napas_Cincin_15: 5311614746291410822
+      Napas_Cincin_16: 6977311810213172354
+      Napas_Cincin_17: 7131949860751483825
+      Napas_Cincin_18: -5250205349989047243
+      Napas_Cincin_2: -1159299589854219602
+      Napas_Cincin_3: 4307027372096827982
+      Napas_Cincin_4: 7188800778555159690
+      Napas_Cincin_5: -7929636880358030152
+      Napas_Cincin_6: -3625645470441844164
+      Napas_Cincin_7: 6704322955150288094
+      Napas_Cincin_8: 232435298948222451
+      Napas_Cincin_9: 1882542837696198757
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

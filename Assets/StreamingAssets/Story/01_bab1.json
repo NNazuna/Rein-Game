@@ -1,0 +1,437 @@
+{
+  "scenes": [
+    {
+      "id": "b1_terperosok",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Rein", "mood": "capek", "text": "Udah lewat tengah malam. Kakiku berat kayak batu."},
+        {"do": "camera", "x": -131, "y": 30},
+        {"do": "wait", "time": 1.4},
+        {"do": "say", "who": "Rein", "mood": "capek", "text": "Makin gelap. Mataku berat banget, kakiku jalan sendiri."},
+        {"do": "cameraFollow"},
+        {"do": "zoom", "value": 1.6},
+        {"do": "event", "name": "sfx:crack"},
+        {"do": "shake", "value": 0.08, "time": 0.5},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Eh, tunggu. Tanahnya..."},
+        {"do": "event", "name": "sfx:crumble"},
+        {"do": "event", "name": "fx:debris"},
+        {"do": "shake", "value": 0.2, "time": 0.6},
+        {"do": "flash", "time": 0.4},
+        {"do": "fade", "to": 1, "time": 0.25},
+        {"do": "teleport", "x": -122.5, "y": 3},
+        {"do": "cameraFollow"},
+        {"do": "wait", "time": 1.4},
+        {"do": "fade", "to": 0, "time": 1.5},
+        {"do": "panic", "value": 0.4},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Aduh... kakiku. Aku terperosok ke bawah."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Tebingnya licin. Nggak bisa dipanjat lagi."},
+        {"do": "zoom", "value": 0},
+        {"do": "camera", "x": -123, "y": 7},
+        {"do": "wait", "time": 1.6},
+        {"do": "say", "who": "Rein", "text": "Di depanku cuma ada gerbang candi tua. Nggak ada jalan lain."},
+        {"do": "cameraFollow"},
+        {"do": "zoom", "value": 1.9},
+        {"do": "wait", "time": 0.5},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Aku cuma mau naik sekali, terus turun. Kenapa malah begini? Aku mau pulang aja."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Ibu bahkan nggak tahu aku di sini."},
+        {"do": "event", "name": "musik:senyap"},
+        {"do": "event", "name": "pose:duduk"},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Mataku panas. Tapi kutahan lagi. Seperti biasa."},
+        {"do": "wait", "time": 1.2},
+        {"do": "zoom", "value": 0},
+        {"do": "panic", "value": 0},
+        {"do": "say", "who": "Rein", "text": "Diam di sini juga percuma. Aku harus cari jalan keluar lewat candi ini."},
+        {"do": "say", "who": "", "text": "Ada tulisan terpahat di tiang gerbang. Sebagian sudah dimakan lumut."},
+        {"do": "say", "who": "", "text": "\"Pintu keluar candi ini hanya terbuka bagi yang menyalakan kedua cincin batu di dalamnya.\""},
+        {"do": "say", "who": "Rein", "text": "Dua cincin batu. Berarti aku harus menemukan dan menyalakan keduanya kalau mau keluar."},
+        {"do": "notice", "header": "Keluar dari Candi Tua", "text": "Temukan dan nyalakan dua cincin batu. Setelah keduanya menyala, pintu keluar di ujung candi terbuka."}
+      ]
+    },
+    {
+      "id": "b1_prasasti1",
+      "type": "dialog",
+      "steps": [
+        {"do": "say", "who": "", "text": "Batu besar ini penuh coretan tangan. Nama, tanggal, pesan-pesan pendek."},
+        {"do": "say", "who": "Rein", "text": "Tulisan para pendaki, ya. Kata Mbah Sum, orang yang naik ke sini suka ninggalin pesan buat dirinya sendiri."},
+        {"do": "say", "who": "", "text": "Salah satunya: \"Rasa minderku kutinggal di sini. Aku mau naik dengan kepala tegak. - D, 2019\""},
+        {"do": "say", "who": "", "text": "Di bawahnya ada tulisan yang lebih kecil: \"Hati-hati di pinggir jurang. Tanahnya rapuh.\""},
+        {"do": "say", "who": "Rein", "text": "Ternyata bukan cuma aku yang naik ke sini sambil bawa beban."},
+        {"do": "say", "who": "Rein", "mood": "tekad", "text": "Aku juga mau ninggalin janji. Kalau sampai puncak, aku nggak akan lari lagi."},
+        {"do": "say", "who": "", "text": "Rein menggores tanda silang kecil di sudut batu. Pengingat untuk janjinya sendiri."}
+      ]
+    },
+    {
+      "id": "b1_pasak",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.4},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Duh. Kepalaku mulai ramai lagi."},
+        {"do": "say", "who": "", "text": "Rein meraba saku jaketnya. Pasak dari Mbah Sum masih ada di sana."},
+        {"do": "say", "who": "Mbah Sum", "text": "(teringat) \"Kalau kepalamu mulai kacau, tancapkan pasaknya ke tanah.\""},
+        {"do": "say", "who": "Rein", "text": "Oke. Kutancapkan dulu di sini. Biar aku punya pegangan."},
+        {"do": "event", "name": "flag:pasak_dibuka"}
+      ]
+    },
+    {
+      "id": "b1_telepon",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.4},
+        {"do": "phone", "who": "Ibu", "name": "tolak", "time": 3},
+        {"do": "wait", "time": 0.4},
+        {"do": "message", "header": "Ibu", "text": "kok nggak diangkat, nak? lagi belajar ya?"},
+        {"do": "message", "header": "Ibu", "text": "uang kos ibu transfer hari jumat ya. minggu ini ibu lembur menjahit seragam, jadi agak telat. jangan lupa makan"},
+        {"do": "whisper", "id": "b1_nanti"}
+      ]
+    },
+    {
+      "id": "b1_relief",
+      "type": "dialog",
+      "steps": [
+        {"do": "say", "who": "", "text": "Batu tua ini penuh pahatan tulisan yang sudah aus. Cuma satu baris yang masih bisa dibaca."},
+        {"do": "say", "who": "", "text": "\"Yang lelah, duduklah. Beban yang dipikul berdua terasa lebih ringan.\""},
+        {"do": "say", "who": "Rein", "text": "Dipikul berdua... Padahal bebannya tetap sama, kan."},
+        {"do": "say", "who": "Rein", "text": "Bedanya cuma nggak dipikul sendirian."},
+        {"do": "say", "who": "Rein", "text": "...Aku nggak punya waktu buat duduk. Aku harus keluar dari sini."}
+      ]
+    },
+    {
+      "id": "b1_prasasti2",
+      "type": "cutscene",
+      "steps": [
+        {"do": "say", "who": "", "text": "Ada satu tulisan yang goresannya masih baru. Kayaknya baru beberapa hari."},
+        {"do": "say", "who": "", "text": "\"Pak, aku sudah sampai di sini. Bapak lihat kan?\""},
+        {"do": "wait", "time": 0.8},
+        {"do": "fade", "to": 1, "time": 0.8},
+        {"do": "event", "name": "memory_on"},
+        {"do": "teleport", "x": 901, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 1.8},
+        {"do": "event", "name": "musik:Sedih_Pemakaman"},
+        {"do": "card", "text": "Tujuh tahun lalu.\nPemakaman Bapak."},
+        {"do": "fade", "to": 0, "time": 1.0},
+        {"do": "say", "who": "Pakde", "text": "Rein. Kamu anak pertama."},
+        {"do": "say", "who": "Pakde", "text": "Mulai hari ini, kamu harapan keluarga. Paham?"},
+        {"do": "say", "who": "Pakde", "text": "Jangan bikin Ibumu tambah susah. Jaga adikmu."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "(12 tahun) ...Iya, Pakde. Aku nggak akan gagal. Janji."},
+        {"do": "fade", "to": 1, "time": 0.6},
+        {"do": "event", "name": "memory_off"},
+        {"do": "teleport", "x": 123, "y": 3},
+        {"do": "zoom", "value": 0},
+        {"do": "cameraFollow"},
+        {"do": "fade", "to": 0, "time": 1.0},
+        {"do": "event", "name": "pose:menunduk"},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Hari itu aku nggak nangis. Rasanya kayak... nggak boleh."},
+        {"do": "wait", "time": 1.0},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Tujuh tahun janji itu kupegang. Sampai semester kemarin."}
+      ]
+    },
+    {
+      "id": "b1_runtuh",
+      "type": "cutscene",
+      "steps": [
+        {"do": "event", "name": "sfx:crack"},
+        {"do": "shake", "value": 0.1, "time": 0.35},
+        {"do": "event", "name": "fx:debris"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Getar lagi. Aku harus cepat."},
+        {"do": "camera", "x": 228, "y": 13},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "Rein", "text": "Pintu keluarnya di ujung sana. Masih tertutup rapat."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Gimana kalau pintu itu nggak akan pernah kebuka? Aku terjebak di sini selamanya."},
+        {"do": "say", "who": "Rein", "text": "...Tapi kata tulisan di gerbang, kedua cincin harus menyala dulu."},
+        {"do": "cameraFollow"},
+        {"do": "notice", "header": "Candi mulai runtuh", "text": "Nyalakan kedua cincin untuk membuka pintu di ujung."}
+      ]
+    },
+    {
+      "id": "b1_rahasia",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.4},
+        {"do": "zoom", "value": 1.6},
+        {"do": "say", "who": "", "text": "Di balik dinding yang retak ada ruang sempit. Di batunya ada tulisan yang sudah pudar."},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "", "text": "\"Untuk anakku kelak. Jatuh itu boleh. Yang penting kamu mau bangun lagi. - Bapak, 2006\""},
+        {"do": "wait", "time": 1.0},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "...Bapak pernah naik ke sini?"},
+        {"do": "say", "who": "Rein", "text": "Tahun segitu aku bahkan belum lahir."},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Bapak nggak nyuruh aku jangan pernah gagal. Bapak cuma mau aku bangun lagi."},
+        {"do": "wait", "time": 0.8},
+        {"do": "notice", "header": "Rahasia ditemukan", "text": "Tulisan Bapak di Candi Tua."}
+      ]
+    },
+    {
+      "id": "b1_kolam",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0.4},
+        {"do": "teleport", "x": 230.8, "y": 12},
+        {"do": "camera", "x": 234, "y": 14},
+        {"do": "fade", "to": 0, "time": 0.6},
+        {"do": "walk", "x": 232.3},
+        {"do": "wait", "time": 0.6},
+        {"do": "wait", "time": 1.4},
+        {"do": "say", "who": "Rein", "text": "Air... Dari gerbang tadi aku haus banget."},
+        {"do": "wait", "time": 0.5},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "wait", "time": 1.2},
+        {"do": "camera", "x": 233.5, "y": 13},
+        {"do": "zoom", "value": 2.2},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "...Tunggu. Aku udah berdiri. Kenapa bayanganku di air masih nunduk?"},
+        {"do": "shake", "value": 0.06, "time": 0.6},
+        {"do": "zoom", "value": 1.6},
+        {"do": "say", "who": "???", "text": "Akhirnya kamu lihat aku juga, Rein."},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "camera", "x": 233, "y": 14},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Si... siapa kamu? Kenapa mukamu sama kayak mukaku?"},
+        {"do": "say", "who": "Gema", "text": "Aku Gema. Suara yang tadi kamu dengar di selasar. Suara yang selalu ikut ke mana pun kamu pergi."},
+        {"do": "say", "who": "Gema", "text": "Kamu naik ke sini buat ninggalin aku di puncak, kan? Yang benar saja."},
+        {"do": "say", "who": "Gema", "text": "Selama ini akulah yang bikin kamu nggak pernah gagal."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Nggak pernah gagal? Semester kemarin aku..."},
+        {"do": "say", "who": "Gema", "text": "Nah, itu. Kamu bukan capek. Kamu memang nggak sanggup."},
+        {"do": "say", "who": "Gema", "text": "Kata Ibu kamu anak yang bisa diandalkan. Kamu tahu itu bohong."},
+        {"do": "say", "who": "Gema", "text": "Nala masih berharap kakaknya kuliah. Mau bilang apa kamu nanti?"},
+        {"do": "actorFade", "id": "gema_air", "to": 0, "time": 0.6},
+        {"do": "shake", "value": 0.12, "time": 0.5},
+        {"do": "actorFade", "id": "gema", "to": 1, "time": 1.0},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "face", "id": "gema", "value": -1},
+        {"do": "wait", "time": 1.4},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "...Berhenti."},
+        {"do": "say", "who": "Rein", "text": "Kata Mbah Sum, kalau ada yang ngikutin aku, jangan lari. Tanya balik: yang dia bilang itu benar, nggak?"},
+        {"do": "say", "who": "Rein", "text": "Coba kucek dulu pakai yang baru saja terjadi di candi."},
+        {"do": "say", "who": "Rein", "text": "Tadi aku yakin bakal terjebak di candi selamanya. Apa buktinya? Cuma karena pintunya masih tertutup."},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Terus, apa yang membantahnya? Dua cincin kunyalakan, pintunya kebuka. Ternyata itu cuma dugaan."},
+        {"do": "wait", "time": 0.8},
+        {"do": "reflection", "id": "refleksi_1"},
+        {"do": "camera", "x": 235, "y": 14},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "Rein", "text": "Pintunya udah kebuka. Itu jalan keluarnya."},
+        {"do": "camera", "x": 234, "y": 14},
+        {"do": "say", "who": "Gema", "text": "Silakan naik. Ke mana pun kamu pergi, aku tetap ikut."},
+        {"do": "actorFade", "id": "gema", "to": 0, "time": 1.2},
+        {"do": "cameraFollow"},
+        {"do": "zoom", "value": 1.6},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "walk", "x": 242.8},
+        {"do": "event", "name": "silau_on"},
+        {"do": "wait", "time": 1.6},
+        {"do": "zoom", "value": 0},
+        {"do": "event", "name": "silau_off"},
+        {"do": "wait", "time": 1.4},
+        {"do": "event", "name": "chapter:2"},
+        {"do": "event", "name": "flag:bab1_selesai"}
+      ]
+    }
+  ],
+  "whispers": [
+    {
+      "id": "b1_nanti",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Nanti aja. Kalau semua ini udah beres."
+        }
+      ]
+    },
+    {
+      "id": "b1_pikiran_sanggup",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Gimana kalau aku nggak kuat?"
+        }
+      ]
+    },
+    {
+      "id": "b1_pikiran_jatuh",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Gimana kalau aku jatuh?"
+        }
+      ]
+    },
+    {
+      "id": "b1_ingat_mbah",
+      "lines": [
+        {
+          "who": "Mbah Sum",
+          "text": "Jangan berhenti di tengah jalan, Nak."
+        }
+      ]
+    },
+    {
+      "id": "b1_bisa",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "...Aku bisa. Bisa, kok."
+        }
+      ]
+    },
+    {
+      "id": "b1_pasak_selesai",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Kalau kepalaku mulai kacau, aku balik ke sini."
+        }
+      ]
+    },
+    {
+      "id": "b1_pasak_udara",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Eh, di udara juga bisa ternyata."
+        }
+      ]
+    },
+    {
+      "id": "b1_pikiran_tahu",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Gimana kalau orang rumah tahu?"
+        }
+      ]
+    },
+    {
+      "id": "b1_pikiran_disini",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Sebenarnya aku lagi ngapain di sini?"
+        }
+      ]
+    },
+    {
+      "id": "b1_papan",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Gimana kalau papan ini ambruk?"
+        }
+      ]
+    },
+    {
+      "id": "b1_gema_samar",
+      "lines": [
+        {
+          "who": "???",
+          "text": "Kamu udah janji nggak bakal gagal, kan?"
+        }
+      ]
+    },
+    {
+      "id": "b1_siapa",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "...Siapa itu? Suaranya kok mirip suaraku sendiri."
+        }
+      ]
+    }
+  ],
+  "tutorials": [
+    {
+      "id": "tut_pasak1",
+      "header": "PASAK TAMBAT",
+      "doneWhisper": "b1_pasak_selesai",
+      "steps": [
+        {
+          "keys": "V",
+          "goal": "PlantGround",
+          "title": "Tekan V: tancapkan pasak",
+          "detail": "Pasak menandai tempat aman. Lingkaran di sekitarnya menunjukkan sisa waktu pasak."
+        },
+        {
+          "keys": "→|V",
+          "goal": "Recall",
+          "title": "Jalan menjauh, lalu tekan V",
+          "detail": "Rein ditarik kembali ke pasak. Pasak hilang bila ditinggal terlalu lama atau terlalu jauh."
+        },
+        {
+          "keys": "V|C",
+          "goal": "JumpAfterArrive",
+          "title": "Tekan V, lalu C saat tiba",
+          "detail": "Begitu tiba di pasak, lompat dan dash terisi lagi, bahkan di udara."
+        }
+      ]
+    },
+    {
+      "id": "tut_pasak2",
+      "header": "PASAK DI UDARA",
+      "doneWhisper": "b1_pasak_udara",
+      "steps": [
+        {
+          "keys": "C|V",
+          "goal": "PlantAir",
+          "title": "Lompat, lalu tekan V di udara",
+          "detail": "Di udara pasak hanya bisa ditancapkan sekali. Bisa lagi setelah Rein menginjak tanah."
+        },
+        {
+          "keys": "V",
+          "goal": "Recall",
+          "title": "Tekan V saat hampir jatuh",
+          "detail": "Rein kembali ke pasak di udara. Lalu tekan C untuk melompat lagi."
+        }
+      ]
+    },
+    {
+      "id": "tut_pasak3",
+      "header": "MEMINDAHKAN PASAK",
+      "steps": [
+        {
+          "keys": "V",
+          "goal": "PlantGround",
+          "title": "Tekan V: tancapkan pasak",
+          "detail": "Mulai dari tempat aman yang pertama."
+        },
+        {
+          "keys": "↓|V",
+          "goal": "MoveAnchor",
+          "title": "Tahan ↓ lalu tekan V",
+          "detail": "Pasak pindah ke tempatmu berdiri, tanpa menarik Rein. Pindahkan pasak setiap kali maju."
+        }
+      ]
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refleksi_1",
+      "number": 1,
+      "title": "Pikiran Otomatis",
+      "text": "Pikiran otomatis adalah pikiran yang muncul cepat dan terasa benar, padahal belum tentu sesuai kenyataan. Pikiran ini wajar dan dialami semua orang. Salah satu bentuknya adalah meramal: yakin hal buruk pasti terjadi, misalnya 'aku pasti gagal lagi'. Langkah pertamanya adalah menyadari pikiran itu, lalu mengeceknya: apa buktinya, dan apa bukti yang membantahnya?",
+      "situation": {
+        "who": "Gema",
+        "text": "Udahlah. Paling gagal lagi, kayak waktu ujian."
+      },
+      "question": "Gema bilang Rein pasti gagal lagi, seperti waktu ujian.\nApa yang Rein lakukan dengan pikiran itu?",
+      "options": [
+        {
+          "text": "\"Iya juga. Pasti gagal lagi.\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Nah. Makin kamu percaya, makin berat kakimu."
+        },
+        {
+          "text": "\"Jangan dipikirin, jangan dipikirin!\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Makin diusir, makin kenceng aku ngomong."
+        },
+        {
+          "text": "\"Itu tebakan, bukan fakta. Cek dulu buktinya.\"",
+          "correct": true,
+          "who": "Rein",
+          "feedback": "Bukti aku pasti gagal? Nggak ada. Yang ada, aku udah naik sampai sini."
+        }
+      ]
+    }
+  ]
+}

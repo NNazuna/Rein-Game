@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 54cebc881e576787bbdafc5b0b619ae7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1655340678898446511
+    second: Napas_Lingkaran_0
+  - first:
+      213: 1894695671579062167
+    second: Napas_Lingkaran_1
+  - first:
+      213: -8430673906356977783
+    second: Napas_Lingkaran_2
+  - first:
+      213: -8062643254284456123
+    second: Napas_Lingkaran_3
+  - first:
+      213: -3844299987749194234
+    second: Napas_Lingkaran_4
+  - first:
+      213: -8093300214029050422
+    second: Napas_Lingkaran_5
+  - first:
+      213: -8226549810078798948
+    second: Napas_Lingkaran_6
+  - first:
+      213: 5959820039401463360
+    second: Napas_Lingkaran_7
+  - first:
+      213: -2622243937684718169
+    second: Napas_Lingkaran_8
+  - first:
+      213: 3151066147359534995
+    second: Napas_Lingkaran_9
+  - first:
+      213: -3976996924093032265
+    second: Napas_Lingkaran_10
+  - first:
+      213: 4937715961825233836
+    second: Napas_Lingkaran_11
+  - first:
+      213: 889928817279049063
+    second: Napas_Lingkaran_12
+  - first:
+      213: 3909278103782012833
+    second: Napas_Lingkaran_13
+  - first:
+      213: 3324675991074399604
+    second: Napas_Lingkaran_14
+  - first:
+      213: -6408795837397607300
+    second: Napas_Lingkaran_15
+  - first:
+      213: 8334074771834536003
+    second: Napas_Lingkaran_16
+  - first:
+      213: -9113458977977932630
+    second: Napas_Lingkaran_17
+  - first:
+      213: -7361086384717878896
+    second: Napas_Lingkaran_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Napas_Lingkaran_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 37
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0fefbb393f8f610800000000000000
+      internalID: 1655340678898446511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_1
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 35
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79fa0fdbcaf4b4a10800000000000000
+      internalID: 1894695671579062167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 33
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fff62ffba300b80800000000000000
+      internalID: -8430673906356977783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_3
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 31
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fecad8dacbb1090800000000000000
+      internalID: -8062643254284456123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_4
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 29
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606bb24778d46aac0800000000000000
+      internalID: -3844299987749194234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_5
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 27
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd9432e552deaf80800000000000000
+      internalID: -8093300214029050422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_6
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 25
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9b223ba88c65dd80800000000000000
+      internalID: -8226549810078798948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_7
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 23
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e57c5dfb885b250800000000000000
+      internalID: 5959820039401463360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_8
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 21
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad71eb280beb9bd0800000000000000
+      internalID: -2622243937684718169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_9
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 19
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39faf1947f5dabb20800000000000000
+      internalID: 3151066147359534995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_10
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 17
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b81d9a5e5edec8c0800000000000000
+      internalID: -3976996924093032265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_11
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 15
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab8e52918a468440800000000000000
+      internalID: 4937715961825233836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_12
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 13
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d1d455b89a95c00800000000000000
+      internalID: 889928817279049063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_13
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 11
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7b32029bb804630800000000000000
+      internalID: 3909278103782012833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_14
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 9
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4756241f23f932e20800000000000000
+      internalID: 3324675991074399604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_15
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 7
+        width: 77
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7cd9e124226f07a0800000000000000
+      internalID: -6408795837397607300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_16
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 5
+        width: 81
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3400eb269d498a370800000000000000
+      internalID: 8334074771834536003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_17
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 3
+        width: 85
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa4e78e385d768180800000000000000
+      internalID: -9113458977977932630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Napas_Lingkaran_18
+      rect:
+        serializedVersion: 2
+        x: 1639
+        y: 1
+        width: 89
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0992ded0fea28d990800000000000000
+      internalID: -7361086384717878896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Napas_Lingkaran_0: 1655340678898446511
+      Napas_Lingkaran_1: 1894695671579062167
+      Napas_Lingkaran_10: -3976996924093032265
+      Napas_Lingkaran_11: 4937715961825233836
+      Napas_Lingkaran_12: 889928817279049063
+      Napas_Lingkaran_13: 3909278103782012833
+      Napas_Lingkaran_14: 3324675991074399604
+      Napas_Lingkaran_15: -6408795837397607300
+      Napas_Lingkaran_16: 8334074771834536003
+      Napas_Lingkaran_17: -9113458977977932630
+      Napas_Lingkaran_18: -7361086384717878896
+      Napas_Lingkaran_2: -8430673906356977783
+      Napas_Lingkaran_3: -8062643254284456123
+      Napas_Lingkaran_4: -3844299987749194234
+      Napas_Lingkaran_5: -8093300214029050422
+      Napas_Lingkaran_6: -8226549810078798948
+      Napas_Lingkaran_7: 5959820039401463360
+      Napas_Lingkaran_8: -2622243937684718169
+      Napas_Lingkaran_9: 3151066147359534995
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

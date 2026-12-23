@@ -1,0 +1,2568 @@
+fileFormatVersion: 2
+guid: c465a158abe74e9babe0669caa38a339
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7753946640368779278
+    second: Batu_5_Puncak_0
+  - first:
+      213: -215417895084287704
+    second: Batu_5_Puncak_16
+  - first:
+      213: -482090267528949272
+    second: Batu_5_Puncak_17
+  - first:
+      213: 4505901974665752473
+    second: Batu_5_Puncak_18
+  - first:
+      213: 8615455714833053840
+    second: Batu_5_Puncak_19
+  - first:
+      213: 8881381025316712788
+    second: Batu_5_Puncak_20
+  - first:
+      213: -4914488750339073310
+    second: Batu_5_Puncak_21
+  - first:
+      213: 8187316626458022652
+    second: Batu_5_Puncak_22
+  - first:
+      213: -2342755886559363174
+    second: Batu_5_Puncak_23
+  - first:
+      213: 1924186087515562598
+    second: Batu_5_Puncak_24
+  - first:
+      213: 2066135355237073026
+    second: Batu_5_Puncak_25
+  - first:
+      213: -5373887609574022401
+    second: Batu_5_Puncak_26
+  - first:
+      213: 2029187572020429886
+    second: Batu_5_Puncak_27
+  - first:
+      213: -2233463807067305773
+    second: Batu_5_Puncak_28
+  - first:
+      213: -2948318870364105342
+    second: Batu_5_Puncak_29
+  - first:
+      213: 6120165879399755038
+    second: Batu_5_Puncak_30
+  - first:
+      213: -2727435758145707230
+    second: Batu_5_Puncak_31
+  - first:
+      213: 8860271311763271296
+    second: Batu_5_Puncak_32
+  - first:
+      213: -7177234795580792023
+    second: Batu_5_Puncak_33
+  - first:
+      213: 2457943320441705221
+    second: Batu_5_Puncak_34
+  - first:
+      213: 6060426580623355762
+    second: Batu_5_Puncak_35
+  - first:
+      213: 5564009592029858410
+    second: Batu_5_Puncak_36
+  - first:
+      213: 3631706654829825363
+    second: Batu_5_Puncak_37
+  - first:
+      213: -157341027087990238
+    second: Batu_5_Puncak_38
+  - first:
+      213: 3468878094615409902
+    second: Batu_5_Puncak_39
+  - first:
+      213: -329729913537984853
+    second: Batu_5_Puncak_40
+  - first:
+      213: -9159376330219285005
+    second: Batu_5_Puncak_41
+  - first:
+      213: -6631351826051876836
+    second: Batu_5_Puncak_42
+  - first:
+      213: 2338699094278015488
+    second: Batu_5_Puncak_43
+  - first:
+      213: 5143425360310424206
+    second: Batu_5_Puncak_44
+  - first:
+      213: -4125815369764582417
+    second: Batu_5_Puncak_45
+  - first:
+      213: -1806442952777180580
+    second: Batu_5_Puncak_46
+  - first:
+      213: 2934382856041534716
+    second: Batu_5_Puncak_47
+  - first:
+      213: 1384489038569203032
+    second: Batu_5_Puncak_48
+  - first:
+      213: -6889321210340218076
+    second: Batu_5_Puncak_49
+  - first:
+      213: 6007115718988946126
+    second: Batu_5_Puncak_50
+  - first:
+      213: -8285545222736626849
+    second: Batu_5_Puncak_51
+  - first:
+      213: -9208556534965398191
+    second: Batu_5_Puncak_52
+  - first:
+      213: 2728237962901817300
+    second: Batu_5_Puncak_53
+  - first:
+      213: -3188851666725868870
+    second: Batu_5_Puncak_54
+  - first:
+      213: -3822164552725310513
+    second: Batu_5_Puncak_55
+  - first:
+      213: 7990055651785733373
+    second: Batu_5_Puncak_56
+  - first:
+      213: 5664998326315687306
+    second: Batu_5_Puncak_57
+  - first:
+      213: 6632960292431857142
+    second: Batu_5_Puncak_58
+  - first:
+      213: -429318156930528506
+    second: Batu_5_Puncak_59
+  - first:
+      213: 1275438317193485345
+    second: Batu_5_Puncak_60
+  - first:
+      213: 4734235631910409246
+    second: Batu_5_Puncak_61
+  - first:
+      213: 2627976657498257811
+    second: Batu_5_Puncak_62
+  - first:
+      213: 4106649240488041416
+    second: Batu_5_Puncak_63
+  - first:
+      213: 3819901351365622868
+    second: Batu_5_Puncak_64
+  - first:
+      213: 8679405789438539336
+    second: Batu_5_Puncak_65
+  - first:
+      213: -2615923574099742364
+    second: Batu_5_Puncak_66
+  - first:
+      213: -7601440117247137346
+    second: Batu_5_Puncak_67
+  - first:
+      213: 8931353297712494043
+    second: Batu_5_Puncak_68
+  - first:
+      213: -1147404608265347767
+    second: Batu_5_Puncak_69
+  - first:
+      213: -4728816404693992090
+    second: Batu_5_Puncak_70
+  - first:
+      213: 611838901945937338
+    second: Batu_5_Puncak_71
+  - first:
+      213: 5099552773569622337
+    second: Batu_5_Puncak_72
+  - first:
+      213: 5756211716684520018
+    second: Batu_5_Puncak_73
+  - first:
+      213: -4277077341224666622
+    second: Batu_5_Puncak_74
+  - first:
+      213: 7741019067549122830
+    second: Batu_5_Puncak_75
+  - first:
+      213: -1937290913576613993
+    second: Batu_5_Puncak_76
+  - first:
+      213: -3398723513328936084
+    second: Batu_5_Puncak_77
+  - first:
+      213: -3807261386866849492
+    second: Batu_5_Puncak_78
+  - first:
+      213: -3566885527974813679
+    second: Batu_5_Puncak_79
+  - first:
+      213: -5880385703797053585
+    second: Batu_5_Puncak_80
+  - first:
+      213: -6142920058573128059
+    second: Batu_5_Puncak_81
+  - first:
+      213: -8741562190485342673
+    second: Batu_5_Puncak_82
+  - first:
+      213: 1279858685637386757
+    second: Batu_5_Puncak_83
+  - first:
+      213: 8469259782829444322
+    second: Batu_5_Puncak_84
+  - first:
+      213: 1584175367442515894
+    second: Batu_5_Puncak_85
+  - first:
+      213: 5571678180100946934
+    second: Batu_5_Puncak_86
+  - first:
+      213: 3627551624698258726
+    second: Batu_5_Puncak_87
+  - first:
+      213: 8075802744052029899
+    second: Batu_5_Puncak_88
+  - first:
+      213: 8912429166671413383
+    second: Batu_5_Puncak_89
+  - first:
+      213: 3603224893819398678
+    second: Batu_5_Puncak_90
+  - first:
+      213: 8844536738260022321
+    second: Batu_5_Puncak_91
+  - first:
+      213: 2454623077324722673
+    second: Batu_5_Puncak_92
+  - first:
+      213: 6451268971456192656
+    second: Batu_5_Puncak_93
+  - first:
+      213: -6284730656823892818
+    second: Batu_5_Puncak_94
+  - first:
+      213: 7690546614053164338
+    second: Batu_5_Puncak_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Batu_5_Puncak_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00c382236d8b9b60800000000000000
+      internalID: 7753946640368779278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b028d041f3aa0460800000000000000
+      internalID: 7208754410130251955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8f2611f38563820800000000000000
+      internalID: 2897600438157375730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f9350f6ecf8f760800000000000000
+      internalID: 7492016048935509802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0359549797e5b10800000000000000
+      internalID: 1972147248600264944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096b9baafa09d26c0800000000000000
+      internalID: -4166514996089866608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a469d6edbe9c9bc0800000000000000
+      internalID: -3774967849184303961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a2dd71d57284150800000000000000
+      internalID: 5856974596181142039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d40f1350f807350800000000000000
+      internalID: 6012462755015052673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f3b245272e27a80800000000000000
+      internalID: -8470458968464212151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61171b5c91b835210800000000000000
+      internalID: 1320552058556870934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f22fd72e88609aa0800000000000000
+      internalID: -6156305730851888397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f90079fe73561d0800000000000000
+      internalID: -3358216444964724879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d7b1e0d015bb640800000000000000
+      internalID: 5096756519812955485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_14
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d97b83ea65a090e0800000000000000
+      internalID: -2265128734064674351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2d4e12330a4caa0800000000000000
+      internalID: -6141607850354093337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8291d35d09ea20df0800000000000000
+      internalID: -215417895084287704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e19346b4754f49f0800000000000000
+      internalID: -482090267528949272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_18
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99feea009fd288e30800000000000000
+      internalID: 4505901974665752473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098bbb4735f309770800000000000000
+      internalID: 8615455714833053840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451b5e8acf0014b70800000000000000
+      internalID: 8881381025316712788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ead267058a3ccbb0800000000000000
+      internalID: -4914488750339073310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_22
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf21eafe7113f9170800000000000000
+      internalID: 8187316626458022652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f7c220febdc7fd0800000000000000
+      internalID: -2342755886559363174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6622d144d0514ba10800000000000000
+      internalID: 1924186087515562598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28008c2a8236cac10800000000000000
+      internalID: 2066135355237073026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2a770f0bd1c65b0800000000000000
+      internalID: -5373887609574022401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_27
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e344aec785f192c10800000000000000
+      internalID: 2029187572020429886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8cf0930842101e0800000000000000
+      internalID: -2233463807067305773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285dd57bb977517d0800000000000000
+      internalID: -2948318870364105342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1da618f0723fe450800000000000000
+      internalID: 6120165879399755038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_31
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e608e0a3362ad0800000000000000
+      internalID: -2727435758145707230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08eeb3770d106fa70800000000000000
+      internalID: 8860271311763271296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92365d3eaf6556c90800000000000000
+      internalID: -7177234795580792023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_34
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503d8fc5d6e5c1220800000000000000
+      internalID: 2457943320441705221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fe3659dd5fa1450800000000000000
+      internalID: 6060426580623355762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a4ecb9e35573d40800000000000000
+      internalID: 5564009592029858410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35dcd8106f9666230800000000000000
+      internalID: 3631706654829825363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_38
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22243d36b2301ddf0800000000000000
+      internalID: -157341027087990238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_39
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee47fa68f3ee32030800000000000000
+      internalID: 3468878094615409902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68fbff3609c6bf0800000000000000
+      internalID: -329729913537984853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_41
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5982191cb53e080800000000000000
+      internalID: -9159376330219285005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_42
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c183a8b06a4b8f3a0800000000000000
+      internalID: -6631351826051876836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a08fe6f6ab47020800000000000000
+      internalID: 2338699094278015488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82d90a3d1e116740800000000000000
+      internalID: 5143425360310424206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_45
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febc55cd7c82eb6c0800000000000000
+      internalID: -4125815369764582417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_46
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a55b494b93ee6e0800000000000000
+      internalID: -1806442952777180580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_47
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf41a5919a509b820800000000000000
+      internalID: 2934382856041534716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855e65bf171b63310800000000000000
+      internalID: 1384489038569203032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b6b124cd63460a0800000000000000
+      internalID: -6889321210340218076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_50
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca500b5bef8d5350800000000000000
+      internalID: 6007115718988946126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b3954c484d30d80800000000000000
+      internalID: -8285545222736626849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1551947de92a43080800000000000000
+      internalID: -9208556534965398191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_53
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d78f71f8f5acd520800000000000000
+      internalID: 2728237962901817300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba646bed4ceeb3d0800000000000000
+      internalID: -3188851666725868870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3d7b90791f4fac0800000000000000
+      internalID: -3822164552725310513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_56
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df47a4c384162ee60800000000000000
+      internalID: 7990055651785733373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_57
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d9a3d96fd1e9e40800000000000000
+      internalID: 5664998326315687306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_58
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f50ca73e320d0c50800000000000000
+      internalID: 6632960292431857142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_59
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bc7803961ca0af0800000000000000
+      internalID: -429318156930528506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c5d35546443b110800000000000000
+      internalID: 1275438317193485345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_61
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e145403693263b140800000000000000
+      internalID: 4734235631910409246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_62
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399b33ca8d2787420800000000000000
+      internalID: 2627976657498257811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_63
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbda6ce9bfbdf830800000000000000
+      internalID: 4106649240488041416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_64
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cbe255a04030530800000000000000
+      internalID: 3819901351365622868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_65
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846f3fc7491737870800000000000000
+      internalID: 8679405789438539336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_66
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461f63e7e5f52bbd0800000000000000
+      internalID: -2615923574099742364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_67
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9a41ecc72428690800000000000000
+      internalID: -7601440117247137346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_68
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5baa1018a82fb70800000000000000
+      internalID: 8931353297712494043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_69
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d92b686999310f0800000000000000
+      internalID: -1147404608265347767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66dbc26c88edf5eb0800000000000000
+      internalID: -4728816404693992090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_71
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abda04a5d30bd7800800000000000000
+      internalID: 611838901945937338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_72
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141b9fd9a3045c640800000000000000
+      internalID: 5099552773569622337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_73
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a1ce00f0c22ef40800000000000000
+      internalID: 5756211716684520018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_74
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a7e6fa1d4c4a4c0800000000000000
+      internalID: -4277077341224666622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_75
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e018ac804df9d6b60800000000000000
+      internalID: 7741019067549122830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_76
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7978ca5ad2c5d15e0800000000000000
+      internalID: -1937290913576613993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_77
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bd24ac8fe45d0d0800000000000000
+      internalID: -3398723513328936084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_78
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c298dbcb0f3e92bc0800000000000000
+      internalID: -3807261386866849492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_79
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110649ea280ef7ec0800000000000000
+      internalID: -3566885527974813679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6724e6ab5ca46ea0800000000000000
+      internalID: -5880385703797053585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_81
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e7029d0c6ffbaa0800000000000000
+      internalID: -6142920058573128059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_82
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26b226a08bbfa680800000000000000
+      internalID: -8741562190485342673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_83
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5026d1091b8f2c110800000000000000
+      internalID: 1279858685637386757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_84
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec0d0286ead88570800000000000000
+      internalID: 8469259782829444322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_85
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7c5567a1f1cf510800000000000000
+      internalID: 1584175367442515894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_86
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fb36b7e8c3925d40800000000000000
+      internalID: 5571678180100946934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_87
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625e78aabf6a75230800000000000000
+      internalID: 3627551624698258726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_88
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9985beec3031070800000000000000
+      internalID: 8075802744052029899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_89
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780c7456b1f4fab70800000000000000
+      internalID: 8912429166671413383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_90
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a23f143f9310230800000000000000
+      internalID: 3603224893819398678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_91
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13471e69d4b1eba70800000000000000
+      internalID: 8844536738260022321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_92
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f19a650fa2901220800000000000000
+      internalID: 2454623077324722673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_93
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090652203f2878950800000000000000
+      internalID: 6451268971456192656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_94
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4210bf3c628c8a0800000000000000
+      internalID: -6284730656823892818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_5_Puncak_95
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d833366f4aba60800000000000000
+      internalID: 7690546614053164338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Batu_5_Puncak_0: 7753946640368779278
+      Batu_5_Puncak_1: 7208754410130251955
+      Batu_5_Puncak_10: 1320552058556870934
+      Batu_5_Puncak_11: -6156305730851888397
+      Batu_5_Puncak_12: -3358216444964724879
+      Batu_5_Puncak_13: 5096756519812955485
+      Batu_5_Puncak_14: -2265128734064674351
+      Batu_5_Puncak_15: -6141607850354093337
+      Batu_5_Puncak_16: -215417895084287704
+      Batu_5_Puncak_17: -482090267528949272
+      Batu_5_Puncak_18: 4505901974665752473
+      Batu_5_Puncak_19: 8615455714833053840
+      Batu_5_Puncak_2: 2897600438157375730
+      Batu_5_Puncak_20: 8881381025316712788
+      Batu_5_Puncak_21: -4914488750339073310
+      Batu_5_Puncak_22: 8187316626458022652
+      Batu_5_Puncak_23: -2342755886559363174
+      Batu_5_Puncak_24: 1924186087515562598
+      Batu_5_Puncak_25: 2066135355237073026
+      Batu_5_Puncak_26: -5373887609574022401
+      Batu_5_Puncak_27: 2029187572020429886
+      Batu_5_Puncak_28: -2233463807067305773
+      Batu_5_Puncak_29: -2948318870364105342
+      Batu_5_Puncak_3: 7492016048935509802
+      Batu_5_Puncak_30: 6120165879399755038
+      Batu_5_Puncak_31: -2727435758145707230
+      Batu_5_Puncak_32: 8860271311763271296
+      Batu_5_Puncak_33: -7177234795580792023
+      Batu_5_Puncak_34: 2457943320441705221
+      Batu_5_Puncak_35: 6060426580623355762
+      Batu_5_Puncak_36: 5564009592029858410
+      Batu_5_Puncak_37: 3631706654829825363
+      Batu_5_Puncak_38: -157341027087990238
+      Batu_5_Puncak_39: 3468878094615409902
+      Batu_5_Puncak_4: 1972147248600264944
+      Batu_5_Puncak_40: -329729913537984853
+      Batu_5_Puncak_41: -9159376330219285005
+      Batu_5_Puncak_42: -6631351826051876836
+      Batu_5_Puncak_43: 2338699094278015488
+      Batu_5_Puncak_44: 5143425360310424206
+      Batu_5_Puncak_45: -4125815369764582417
+      Batu_5_Puncak_46: -1806442952777180580
+      Batu_5_Puncak_47: 2934382856041534716
+      Batu_5_Puncak_48: 1384489038569203032
+      Batu_5_Puncak_49: -6889321210340218076
+      Batu_5_Puncak_5: -4166514996089866608
+      Batu_5_Puncak_50: 6007115718988946126
+      Batu_5_Puncak_51: -8285545222736626849
+      Batu_5_Puncak_52: -9208556534965398191
+      Batu_5_Puncak_53: 2728237962901817300
+      Batu_5_Puncak_54: -3188851666725868870
+      Batu_5_Puncak_55: -3822164552725310513
+      Batu_5_Puncak_56: 7990055651785733373
+      Batu_5_Puncak_57: 5664998326315687306
+      Batu_5_Puncak_58: 6632960292431857142
+      Batu_5_Puncak_59: -429318156930528506
+      Batu_5_Puncak_6: -3774967849184303961
+      Batu_5_Puncak_60: 1275438317193485345
+      Batu_5_Puncak_61: 4734235631910409246
+      Batu_5_Puncak_62: 2627976657498257811
+      Batu_5_Puncak_63: 4106649240488041416
+      Batu_5_Puncak_64: 3819901351365622868
+      Batu_5_Puncak_65: 8679405789438539336
+      Batu_5_Puncak_66: -2615923574099742364
+      Batu_5_Puncak_67: -7601440117247137346
+      Batu_5_Puncak_68: 8931353297712494043
+      Batu_5_Puncak_69: -1147404608265347767
+      Batu_5_Puncak_7: 5856974596181142039
+      Batu_5_Puncak_70: -4728816404693992090
+      Batu_5_Puncak_71: 611838901945937338
+      Batu_5_Puncak_72: 5099552773569622337
+      Batu_5_Puncak_73: 5756211716684520018
+      Batu_5_Puncak_74: -4277077341224666622
+      Batu_5_Puncak_75: 7741019067549122830
+      Batu_5_Puncak_76: -1937290913576613993
+      Batu_5_Puncak_77: -3398723513328936084
+      Batu_5_Puncak_78: -3807261386866849492
+      Batu_5_Puncak_79: -3566885527974813679
+      Batu_5_Puncak_8: 6012462755015052673
+      Batu_5_Puncak_80: -5880385703797053585
+      Batu_5_Puncak_81: -6142920058573128059
+      Batu_5_Puncak_82: -8741562190485342673
+      Batu_5_Puncak_83: 1279858685637386757
+      Batu_5_Puncak_84: 8469259782829444322
+      Batu_5_Puncak_85: 1584175367442515894
+      Batu_5_Puncak_86: 5571678180100946934
+      Batu_5_Puncak_87: 3627551624698258726
+      Batu_5_Puncak_88: 8075802744052029899
+      Batu_5_Puncak_89: 8912429166671413383
+      Batu_5_Puncak_9: -8470458968464212151
+      Batu_5_Puncak_90: 3603224893819398678
+      Batu_5_Puncak_91: 8844536738260022321
+      Batu_5_Puncak_92: 2454623077324722673
+      Batu_5_Puncak_93: 6451268971456192656
+      Batu_5_Puncak_94: -6284730656823892818
+      Batu_5_Puncak_95: 7690546614053164338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

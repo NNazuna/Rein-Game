@@ -1,0 +1,27 @@
+Hasil Rein > Pasang SFX Pilihan
+
+lompat          tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/lompat.wav
+mendarat        tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/mendarat.wav
+melesat         tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/melesat.wav
+pegangan        tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/pegangan.wav
+jatuh           tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/jatuh.wav
+muncul          tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/muncul.wav
+tancap_pasak    tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/tancap_pasak.wav
+tarik_pasak     tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/tarik_pasak.wav
+sampai_pasak    tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/sampai_pasak.wav
+pasak_patah     tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/pasak_patah.wav
+sentuh_bintang  tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/sentuh_bintang.wav
+dapat_bintang   tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/dapat_bintang.wav
+papan_runtuh    tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/papan_runtuh.wav
+tanah_retak     tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/tanah_retak.wav
+pintu           tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/pintu.wav
+cincin          tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/cincin.wav
+rahasia         tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/rahasia.wav
+piring          tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/piring.wav
+menu_geser      tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/menu_geser.wav
+menu_pilih      tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/menu_pilih.wav
+dialog          suara bawaan gaya Celeste
+hp_getar        tetap (sudah diproses) Assets/Audio/Sfx/Terpasang/hp_getar.wav
+hp_dering       PILIHANMU Assets/Audio/Sfx/Pilihan/hp_dering.wav  1.02s, keras 0.128->0.080
+detak_jantung   PILIHANMU Assets/Audio/Sfx/Pilihan/detak_jantung.wav  0.62s, keras 0.309->0.200
+hujan           PILIHANMU Assets/Audio/Sfx/Pilihan/hujan.ogg  27.00s, keras 0.092->0.090

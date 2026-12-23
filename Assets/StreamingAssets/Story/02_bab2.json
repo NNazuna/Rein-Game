@@ -1,0 +1,275 @@
+{
+  "scenes": [
+    {
+      "id": "b2_awal",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.3},
+        {"do": "event", "name": "gema_kejar_show"},
+        {"do": "shake", "value": 0.05, "time": 0.4},
+        {"do": "wait", "time": 0.9},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "zoom", "value": 1.5},
+        {"do": "say", "who": "Gema", "text": "Kok kabur? Aku cuma ngomongin yang kamu pikirin sendiri."},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Aku naik gunung ini justru buat ninggalin kamu."},
+        {"do": "say", "who": "Gema", "text": "Telepon Ibu kamu tolak. Kampus kamu hindari. Sekarang giliran aku?"},
+        {"do": "say", "who": "Gema", "text": "Lari saja. Aku selalu lebih cepat."},
+        {"do": "zoom", "value": 0},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "notice", "header": "Lari!", "text": "Kalau Gema menyentuhmu, kamu akan kembali ke titik aman terakhir."},
+        {"do": "event", "name": "flag:b2_kejar"}
+      ]
+    },
+    {
+      "id": "b2_tepi",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0.3},
+        {"do": "event", "name": "flag:b2_kejar_selesai"},
+        {"do": "teleport", "x": 392.5, "y": 21},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "camera", "x": 390.5, "y": 24},
+        {"do": "fade", "to": 0, "time": 0.6},
+        {"do": "wait", "time": 0.5},
+        {"do": "say", "who": "Rein", "text": "Kata Mbah Sum jangan lari. Tapi sejak semester lalu, cuma itu yang kulakukan."},
+        {"do": "say", "who": "Gema", "text": "Jalannya habis, Rein. Mau lari ke mana lagi?"},
+        {"do": "shake", "value": 0.1, "time": 0.4},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Diam! Kamu nggak tahu apa-apa!"},
+        {"do": "zoom", "value": 1.9},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Gema", "text": "Justru aku tahu semuanya. Beasiswamu udah dicabut sejak semester lalu."},
+        {"do": "say", "who": "Gema", "text": "Ibu udah tahu, belum?"},
+        {"do": "say", "who": "Gema", "text": "Tadi kamu hampir cerita ke Mbah. Kok berhenti?"},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "...Aku belum siap."},
+        {"do": "say", "who": "Gema", "text": "Kamu nggak akan pernah merasa siap. Kamu cuma bisa memilih."},
+        {"do": "wait", "time": 2.0},
+        {"do": "phone", "who": "Ibu", "name": "tolak", "time": 3},
+        {"do": "wait", "time": 0.4},
+        {"do": "message", "header": "Ibu", "text": "nak, kok susah dihubungi? kamu baik-baik saja kan?"},
+        {"do": "message", "header": "Ibu", "who": "Rein", "text": "aman, bu. lagi di perpustakaan. kuliahku lancar kok"},
+        {"do": "message", "header": "Nala", "text": "kak, ibu nanya terus kakak kapan pulang. aku bilang kakak sibuk tugas"},
+        {"do": "message", "header": "Nala", "text": "kak, kakak nggak apa-apa kan?"},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Gema", "text": "\"Kuliah lancar.\" Padahal kamu udah nggak kuliah."},
+        {"do": "say", "who": "Gema", "text": "Sekarang adikmu ikut bohong buat kamu."},
+        {"do": "event", "name": "kabut_b2"},
+        {"do": "shake", "value": 0.14, "time": 0.6},
+        {"do": "panic", "value": 0.5},
+        {"do": "zoom", "value": 2.3},
+        {"do": "say", "who": "Gema", "text": "Ibu lembur menjahit buat bayar kuliah yang udah nggak kamu jalani."},
+        {"do": "say", "who": "Gema", "text": "Kakak macam apa yang bikin adiknya ikut nutupin kebohongan?"},
+        {"do": "event", "name": "sfx:thunder"},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Cukup... Cukup!"},
+        {"do": "shake", "value": 0.2, "time": 0.5},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Aku nggak mau dengar lagi!"},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 1.4},
+        {"do": "cameraFollow"},
+        {"do": "walk", "x": 394.2},
+        {"do": "say", "who": "Gema", "text": "Lari lagi, Rein. Cuma itu yang kamu bisa."},
+        {"do": "event", "name": "gema_kejar_hide"},
+        {"do": "shake", "value": 0.1, "time": 0.6},
+        {"do": "fade", "to": 1, "time": 1.4},
+        {"do": "panic", "value": 0},
+        {"do": "zoom", "value": 0},
+        {"do": "card", "text": "Rein berlari menembus kabut dan hujan, tanpa tahu arah."},
+        {"do": "event", "name": "kabut_b2_off"},
+        {"do": "teleport", "x": 403.5, "y": 33},
+        {"do": "cameraFollow"}
+      ]
+    },
+    {
+      "id": "b2_pondok",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0},
+        {"do": "teleport", "x": 414.5, "y": 33},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "wait", "time": 1.0},
+        {"do": "fade", "to": 0, "time": 2.0},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Rein", "text": "Hah... hah... Ada pondok pendaki."},
+        {"do": "say", "who": "Rein", "mood": "capek", "text": "Aku lari terus sampai kakiku nggak kuat. Untung ada tempat berteduh."},
+        {"do": "say", "who": "Rein", "text": "Suara Gema udah nggak kedengaran. Tinggal suara hujan."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Tadi aku bilang ke Ibu kuliahku lancar. Nala sampai ikut nutupin."},
+        {"do": "wait", "time": 0.6},
+        {"do": "fade", "to": 1, "time": 0.6},
+        {"do": "event", "name": "memory_on"},
+        {"do": "teleport", "x": 939, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 2.0},
+        {"do": "event", "name": "musik:Sedih_Kenangan"},
+        {"do": "card", "text": "Satu tahun lalu.\nHari terakhir daftar ulang."},
+        {"do": "fade", "to": 0, "time": 1.0},
+        {"do": "say", "who": "", "text": "Malam itu Ibu duduk di depan mesin jahit."},
+        {"do": "walk", "x": 941.5},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Ibu", "text": "Udah, Nak. Uang pangkal kuliahmu udah Ibu bayar. Kamu tinggal berangkat."},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Bu... cincin Ibu ke mana? Cincin dari Bapak."},
+        {"do": "say", "who": "Ibu", "text": "Ah, cuma cincin. Nanti bisa beli lagi."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Tapi itu peninggalan Bapak, Bu..."},
+        {"do": "say", "who": "Ibu", "text": "Makanya kuliah yang bener. Bapak juga pasti pengin kamu sukses."},
+        {"do": "say", "who": "", "text": "Ibu kembali menjahit. Bunyi mesinnya terdengar sampai larut malam."},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "(dalam hati) Aku janji, Bu. Cincin itu nggak akan sia-sia."},
+        {"do": "fade", "to": 1, "time": 0.6},
+        {"do": "event", "name": "memory_off"},
+        {"do": "teleport", "x": 414.5, "y": 33},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 0},
+        {"do": "cameraFollow"},
+        {"do": "fade", "to": 0, "time": 1.0},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Satu semester penuh aku nggak pernah ke kampus. Beasiswaku udah dicabut."},
+        {"do": "zoom", "value": 1.8},
+        {"do": "wait", "time": 0.6},
+        {"do": "event", "name": "pose:duduk"},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Terus cincin Ibu itu... buat apa?"},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Tiap Minggu Ibu nelepon. Tiap Minggu juga aku jawab: \"Lancar, Bu.\""},
+        {"do": "wait", "time": 0.6},
+        {"do": "reflection", "id": "refleksi_2"},
+        {"do": "zoom", "value": 0},
+        {"do": "event", "name": "hujan_reda"},
+        {"do": "wait", "time": 2.5},
+        {"do": "say", "who": "", "text": "Pelan-pelan, hujan di luar pondok mulai reda."},
+        {"do": "say", "who": "Rein", "text": "Jalannya masuk ke hutan. Lanjut aja."},
+        {"do": "event", "name": "chapter:3"},
+        {"do": "event", "name": "flag:bab2_selesai"},
+        {"do": "cameraFollow"}
+      ]
+    }
+  ],
+  "whispers": [
+    {
+      "id": "b2_kecewa",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Ibu pasti kecewa banget."
+        }
+      ]
+    },
+    {
+      "id": "b2_gagal",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Anak-anak kampus pasti udah tahu kamu nggak kuliah lagi."
+        }
+      ]
+    },
+    {
+      "id": "b2_pura",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Senyum terus. Nggak capek?"
+        }
+      ]
+    },
+    {
+      "id": "b2_ujian",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Ruang 3.04. Masih ingat, kan?"
+        }
+      ]
+    },
+    {
+      "id": "b2_lagi",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Paling juga gagal lagi."
+        }
+      ]
+    },
+    {
+      "id": "b2_juara",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Dulu juara kelas. Sekarang?"
+        }
+      ]
+    },
+    {
+      "id": "b2_beasiswa",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Cincin Ibu dijual buat ini?"
+        }
+      ]
+    },
+    {
+      "id": "b2_malu",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "\"Harapan keluarga,\" kata Pakde."
+        }
+      ]
+    },
+    {
+      "id": "b2_sendiri",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Nala pengin kuliah kayak kamu. Gimana kalau dia tahu kamu berhenti?"
+        }
+      ]
+    },
+    {
+      "id": "b2_lari",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Lari aja terus. Kayak biasa."
+        }
+      ]
+    },
+    {
+      "id": "b2_diam",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Diam. Diam. Diam."
+        }
+      ]
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refleksi_2",
+      "number": 2,
+      "title": "Menghindar dan Menebak Pikiran Orang",
+      "text": "Saat cemas, kita sering menebak isi pikiran orang lain, misalnya 'Ibu pasti kecewa', tanpa pernah memastikannya. Lalu kita menghindar supaya tidak perlu menghadapinya. Menghindar memang bikin lega sebentar, tapi justru membuat cemas bertahan lama, karena kita tidak pernah sempat membuktikan bahwa ketakutan itu belum tentu benar. Daripada menebak, coba tanyakan langsung kepada orangnya.",
+      "situation": {
+        "who": "Gema",
+        "text": "Ibu pasti kecewa. Udah, nggak usah bilang. Lebih aman."
+      },
+      "question": "Rein belum cerita ke Ibu bahwa beasiswanya dicabut. Kata Gema, Ibu pasti kecewa, jadi tidak usah bilang.\nBagaimana Rein menanggapi pikiran itu?",
+      "options": [
+        {
+          "text": "\"Iya. Mending diem aja.\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Aman sih. Tapi cuma sebentar, kan?"
+        },
+        {
+          "text": "\"Aku kan belum tahu Ibu bakal gimana. Kalau nggak pernah ngomong, ya nggak bakal tahu.\"",
+          "correct": true,
+          "who": "Rein",
+          "feedback": "\"Ibu pasti kecewa\" itu tebakanku doang. Belum pernah dicek."
+        },
+        {
+          "text": "\"Nanti aja, kalau semuanya udah beres.\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Kamu ngomong gitu udah satu semester."
+        }
+      ]
+    }
+  ]
+}

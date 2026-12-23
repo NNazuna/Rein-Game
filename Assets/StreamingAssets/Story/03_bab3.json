@@ -1,0 +1,238 @@
+{
+  "scenes": [
+    {
+      "id": "b3_bagas",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.6},
+        {"do": "face", "id": "bagas", "value": 1},
+        {"do": "say", "who": "Bagas", "text": "Halo guys, balik lagi sama Bagas! Hari ini kita mau..."},
+        {"do": "face", "id": "bagas", "value": -1},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Bagas", "text": "Eh, ada orang. Halo! Sendirian aja?"},
+        {"do": "say", "who": "Rein", "text": "Iya, sendirian."},
+        {"do": "say", "who": "Bagas", "text": "Bareng aku aja. Jembatan di depan lumayan serem kalau kabutnya tebal."},
+        {"do": "say", "who": "Bagas", "text": "Masih kuliah? Kampus mana?"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "...Lagi libur kuliah."},
+        {"do": "say", "who": "Bagas", "text": "Wah, enak banget. Aku harusnya lagi Ujian Akhir Semester (UAS), tapi kabur dulu. Hehe. Jangan bilang siapa-siapa, ya."},
+        {"do": "say", "who": "Rein", "text": "Haha... iya."},
+        {"do": "actor", "id": "bagas", "x": 458.3, "speed": 2},
+        {"do": "actorFade", "id": "bagas", "to": 0, "time": 0.8},
+        {"do": "actorFade", "id": "bagas_j", "to": 1, "time": 0},
+        {"do": "notice", "header": "Bagas jalan duluan", "text": "Dia menunggumu di jembatan."}
+      ]
+    },
+    {
+      "id": "b3_hutan",
+      "type": "dialog",
+      "steps": [
+        {"do": "say", "who": "Rein", "text": "Bagas bilang dia kabur dari ujian. Tapi dia bisa ketawa waktu ngomongnya."},
+        {"do": "say", "who": "Gema", "text": "Dia ramah karena belum tahu apa-apa soal kamu."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Mungkin. Tapi udah lama nggak ada yang nanya kabarku tanpa kujawab pakai bohong."}
+      ]
+    },
+    {
+      "id": "b3_kenangan",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.3},
+        {"do": "say", "who": "Rein", "text": "Sepi. Kayak kamar kos malam sebelum ujian."},
+        {"do": "fade", "to": 1, "time": 0.5},
+        {"do": "event", "name": "memory_on"},
+        {"do": "teleport", "x": 983, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 2.0},
+        {"do": "event", "name": "musik:Sedih_Kenangan"},
+                {"do": "fade", "to": 0, "time": 0.8},
+        {"do": "message", "header": "Nala", "text": "kak besok ujian kan?? semangat yaaa. nanti aku mau kuliah di kampus kakak juga pokoknya"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Jam tiga pagi. Hari ini ujian. Materinya udah kubaca tiga kali, tapi nggak ada yang nyangkut."},
+        {"do": "panic", "value": 0.5},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Kalau nilaiku jelek hari ini... Ibu gimana? Nala gimana?"},
+        {"do": "shake", "value": 0.12, "time": 0.4},
+        {"do": "panic", "value": 0},
+        {"do": "fade", "to": 1, "time": 0.5},
+        {"do": "event", "name": "memory_off"},
+        {"do": "teleport", "x": 530, "y": 45.5},
+        {"do": "zoom", "value": 0},
+        {"do": "cameraFollow"},
+        {"do": "fade", "to": 0, "time": 0.6},
+        {"do": "say", "who": "Rein", "text": "Udah. Jangan dipikirin sekarang."}
+      ]
+    },
+    {
+      "id": "b3_panik",
+      "type": "cutscene",
+      "steps": [
+        {"do": "event", "name": "sfx:crack"},
+        {"do": "shake", "value": 0.08, "time": 0.6},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Papannya berderit... Ada yang retak di bawah kakiku."},
+        {"do": "camera", "x": 597.5, "y": 52},
+        {"do": "wait", "time": 1.6},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Jauh banget ke bawah. Dasarnya ketutup kabut."},
+        {"do": "panic", "value": 0.3},
+        {"do": "event", "name": "sfx:crumble"},
+        {"do": "shake", "value": 0.1, "time": 0.5},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Jantungku berdebar, kepalaku kosong. Persis kayak di ruang ujian waktu itu."},
+        {"do": "cameraFollow"},
+        {"do": "panic", "value": 0.6},
+        {"do": "wait", "time": 1.0},
+        {"do": "panic", "value": 1},
+        {"do": "freezePlay", "time": 3.5, "lines": ["Napasku sesak", "Jantungku berdebar kencang", "Ini seperti saat di ruang ujian", "Jangan melihat ke bawah", "Aku tidak sanggup lagi"]},
+        {"do": "event", "name": "pose:gemetar"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Aku nggak bisa napas... aku kenapa..."},
+        {"do": "actorFade", "id": "bagas_j", "to": 1, "time": 0},
+        {"do": "actor", "id": "bagas_j", "x": -1.6, "fromRein": true, "speed": 4},
+        {"do": "face", "id": "bagas_j", "value": 1},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "zoom", "value": 1.7},
+        {"do": "say", "who": "Bagas", "text": "Hei, hei. Lihat aku. Kamu aman.", "locked": true},
+        {"do": "say", "who": "Bagas", "text": "Ini serangan panik, bukan bahaya. Badanmu cuma kaget. Nanti reda sendiri, kok.", "locked": true},
+        {"do": "say", "who": "Bagas", "text": "Tarik napas lewat hidung pelan-pelan sampai perutmu mengembang. Terus buang lewat mulut, lebih lama dari tarikannya. Ikutin lingkaran ini, ya.", "locked": true},
+        {"do": "zoom", "value": 0},
+        {"do": "breathing", "value": 3},
+        {"do": "panic", "value": 0},
+        {"do": "wait", "time": 0.8},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "...Udah. Agak mendingan."},
+        {"do": "say", "who": "Bagas", "text": "Napas nggak bikin takutnya hilang. Napas cuma bikin kamu cukup tenang buat memilih."},
+        {"do": "say", "who": "Rein", "text": "Jadi aku tetap takut?"},
+        {"do": "say", "who": "Bagas", "text": "Iya. Bedanya, sekarang kamu yang milih. Bukan takutnya."},
+        {"do": "say", "who": "Rein", "text": "Kata Mbah Sum, yang jatuh itu malah yang berhenti di tengah jembatan."},
+        {"do": "say", "who": "Bagas", "text": "Bener. Papannya udah tua. Jalan terus, pelan-pelan, tapi jangan berhenti."},
+        {"do": "notice", "header": "Jembatan rapuh", "text": "Papan retak kalau kamu berdiri diam terlalu lama. Terus berjalan."},
+        {"do": "actorFade", "id": "bagas_j", "to": 0, "time": 0.8},
+        {"do": "actor", "id": "bagas_j", "x": 635.2, "speed": 0},
+        {"do": "face", "id": "bagas_j", "value": -1},
+        {"do": "actorFade", "id": "bagas_j", "to": 1, "time": 0}
+      ]
+    },
+    {
+      "id": "b3_akhir",
+      "type": "cutscene",
+      "steps": [
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Bagas", "text": "Jujur ya, aku juga sering panik kayak gitu."},
+        {"do": "say", "who": "Bagas", "text": "Tiap penonton videoku turun, rasanya kayak semua orang ninggalin aku. Makanya aku naik gunung: biar ada konten baru. Hehe."},
+        {"do": "say", "who": "Rein", "text": "Gas... penontonmu turun pun, kamu tetap baik-baik aja, kok."},
+        {"do": "say", "who": "Bagas", "text": "Hehe. Kalimat itu berlaku buat kamu juga, tahu."},
+        {"do": "wait", "time": 1.0},
+        {"do": "zoom", "value": 1.7},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "...Gas. Tadi aku bohong. Aku nggak lagi libur kuliah."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Aku udah nggak kuliah sejak semester lalu. Beasiswaku dicabut. Keluargaku belum tahu."},
+        {"do": "say", "who": "Rein", "text": "Padahal uang pangkalnya dari cincin nikah Ibu. Peninggalan Bapak."},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "Bagas", "text": "...Berat banget itu, Rein."},
+        {"do": "say", "who": "Bagas", "text": "Kamu nggak menyia-nyiakan apa-apa. Kamu cuma lagi kewalahan."},
+        {"do": "say", "who": "Bagas", "text": "Makasih udah cerita, ya. Santai, aku nggak mikir yang aneh-aneh."},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "...Ternyata cerita nggak seseram yang kubayangin."},
+        {"do": "wait", "time": 0.8},
+        {"do": "zoom", "value": 0},
+        {"do": "say", "who": "Bagas", "text": "Aku turun lewat jalur timur, ya. Eh, sini pinjam HP-mu bentar."},
+        {"do": "say", "who": "", "text": "Bagas mengetik nomornya di ponsel Rein, lalu mengembalikannya sambil nyengir."},
+        {"do": "say", "who": "Bagas", "text": "Udah kusimpan. Kabarin aku kalau udah sampai atas, ya. Janji?"},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "...Janji. Hati-hati, Gas."},
+        {"do": "notice", "header": "Kontak baru", "text": "Bagas tersimpan di ponsel Rein."},
+        {"do": "actor", "id": "bagas_j", "x": 637.6, "speed": 2},
+        {"do": "actorFade", "id": "bagas_j", "to": 0, "time": 1.0},
+        {"do": "wait", "time": 0.6},
+        {"do": "reflection", "id": "refleksi_3"},
+        {"do": "wait", "time": 1.0},
+        {"do": "say", "who": "Rein", "text": "Jalan ke puncak ada di bawah sana, lewat kaki tebing."},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "walk", "x": 637.5},
+        {"do": "fade", "to": 1, "time": 1.2},
+        {"do": "card", "text": "Rein menuruni jalan setapak di balik jembatan. Rumput hijau berganti batu, dan jalannya mengarah ke kaki tebing."},
+        {"do": "teleport", "x": 641.5, "y": 61},
+        {"do": "cameraFollow"},
+        {"do": "fade", "to": 0, "time": 1.5},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Udaranya jadi dingin di sini."}
+      ]
+    },
+    {
+      "id": "b3_jalur",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.3},
+        {"do": "shake", "value": 0.04, "time": 0.5},
+        {"do": "event", "name": "musik:senyap"},
+        {"do": "say", "who": "", "text": "Ponsel Rein bergetar di saku. Ibu."},
+        {"do": "event", "name": "pose:menunduk"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Ke Bagas aja aku bisa... Ke Ibu, mungkin aku juga bisa."},
+        {"do": "camera", "x": 662, "y": 55},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "actorFade", "id": "gema3", "to": 1, "time": 0.8},
+        {"do": "say", "who": "Gema", "text": "Bagas itu orang asing. Dia nggak rugi apa-apa kalau kamu jujur."},
+        {"do": "say", "who": "Gema", "text": "Ibu beda. Ibu udah jual cincinnya buat kuliahmu."},
+        {"do": "panic", "value": 0.6},
+        {"do": "phone", "who": "Ibu", "name": "tolak", "time": 2.5},
+        {"do": "panic", "value": 0},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Rein", "text": "...Maaf, Bu."},
+        {"do": "say", "who": "Gema", "text": "Tuh, kan. Sama aja. Kamu tetap nggak berani."},
+        {"do": "say", "who": "Gema", "text": "Masih mau ninggalin aku di puncak?"},
+        {"do": "shake", "value": 0.12, "time": 0.4},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Iya! Biar kepalaku tenang!"},
+        {"do": "say", "who": "Gema", "text": "...Kita lihat nanti."},
+        {"do": "actorFade", "id": "gema3", "to": 0, "time": 1.2},
+        {"do": "wait", "time": 0.8},
+        {"do": "event", "name": "chapter:4"},
+        {"do": "event", "name": "flag:bab3_selesai"},
+        {"do": "cameraFollow"}
+      ]
+    }
+  ],
+  "whispers": [
+    {
+      "id": "b3_ninggalin",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Bagas juga bakal kecewa kalau tahu."
+        }
+      ]
+    },
+    {
+      "id": "b3_tinggi",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Tinggi, ya. Masih ingat rasanya susah napas?"
+        }
+      ]
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refleksi_3",
+      "number": 3,
+      "title": "Tubuh Saat Cemas",
+      "text": "Saat panik, jantung berdebar, napas sesak, dan badan gemetar. Itu reaksi alami tubuh saat merasa terancam. Panik bisa makin kuat kalau reaksi itu ditafsirkan sebagai bahaya, misalnya 'jantungku kenapa-napa'. Padahal reaksi ini, walau sangat tidak nyaman, tidak berbahaya: biasanya memuncak dalam beberapa menit lalu mereda. Napas pelan, dengan buang napas lebih lama daripada tarik napas, dapat membantu tubuh lebih tenang. Kalau kamu ragu dengan kondisi fisikmu, tetap periksakan ke tenaga medis.",
+      "situation": {
+        "who": "Rein",
+        "text": "Tadi di jembatan jantungku kenceng banget. Aku kira aku bakal pingsan."
+      },
+      "question": "Di jembatan tadi, jantung Rein berdebar kencang sampai ia mengira akan pingsan.\nApa yang sebenarnya terjadi pada Rein?",
+      "options": [
+        {
+          "text": "\"Jangan-jangan jantungku kenapa-napa.\"",
+          "correct": false,
+          "who": "Bagas",
+          "feedback": "(teringat) \"Kalau ragu, periksa aja ke dokter. Tapi tadi itu panik, bukan bahaya.\""
+        },
+        {
+          "text": "\"Badanku lagi panik. Serem, tapi nggak bahaya, dan nanti reda sendiri.\"",
+          "correct": true,
+          "who": "Rein",
+          "feedback": "Terus napas pelan, buangnya lebih lama. Tadi itu bikin aku lebih tenang."
+        },
+        {
+          "text": "\"Lain kali tahan napas aja sampai tenang.\"",
+          "correct": false,
+          "who": "Bagas",
+          "feedback": "(teringat) \"Jangan ditahan. Tarik pelan, buang lebih lama.\""
+        }
+      ]
+    }
+  ]
+}

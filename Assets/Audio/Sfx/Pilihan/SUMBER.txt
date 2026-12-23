@@ -1,0 +1,5 @@
+# nama_slot | link | pembuat/channel | lisensi | berkas asli
+hujan | https://opengameart.org/content/rain-loopable | Ylmir (OpenGameArt) | CC0 1.0 (domain publik) | 1.ogg dari "Rain loopable" (= Assets/Audio/Ambience/Hujan_Ylmir.ogg)
+detak_jantung | https://pixabay.com/sound-effects/heartbeat-sound-372448/ | DRAGON-STUDIO (Pixabay) | Pixabay Content License, bebas komersial, kredit tidak wajib | dragon-studio-heartbeat-sound-372448.mp3 (dipotong 0,38-1,00 detik = satu detak)
+hp_dering | (dibuat sendiri, tanpa tautan) | Buatan sendiri dengan kode (buat_dering.py) | karya sendiri, tanpa lisensi pihak ketiga | hp_dering.wav (nada 440+480 Hz, 1,6 detik)
+hp_getar (diganti 29 Nov 2026) | https://soundshelf.itch.io/ultimate-ui-sound-pack-20-modern-interface-sfx | SoundShelfST, Ultimate UI Sound Pack: UI_Notification_Short - Light | Royalty-free for personal and commercial use (README paket) | hp_getar.wav (notifikasi pesan, 1,5 detik)

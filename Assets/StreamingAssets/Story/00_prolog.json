@@ -1,0 +1,166 @@
+{
+  "scenes": [
+    {
+      "id": "pembuka",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0},
+        {"do": "event", "name": "chapter:0"},
+        {"do": "wait", "time": 1.0},
+        {"do": "teleport", "x": 846.5, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 1.8},
+        {"do": "fade", "to": 0, "time": 1.2},
+        {"do": "card", "text": "Satu semester sebelumnya.\nRuang 3.04, Ujian Akhir Semester (UAS)."},
+        {"do": "say", "who": "Pengawas", "text": "Waktu kalian sembilan puluh menit. Silakan dimulai."},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Rein", "text": "Mata kuliah ini penentu beasiswaku. Kalau nilainya turun lagi, beasiswaku bisa dicabut."},
+        {"do": "say", "who": "", "text": "Rein membalik lembar soal. Hurufnya terbaca jelas, tapi tidak satu kalimat pun yang mau masuk ke kepalanya."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Aku belajar sampai subuh. Kenapa semuanya hilang begitu saja?"},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "", "text": "Bunyi pena orang lain menggaruk kertas, terus, tanpa jeda. Lembar jawaban Rein masih putih bersih."},
+        {"do": "say", "who": "Pengawas", "text": "Waktu tinggal tiga puluh menit lagi."},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Tiga puluh menit?! Satu nomor pun belum kutulis..."},
+        {"do": "panic", "value": 0.5},
+        {"do": "zoom", "value": 2.2},
+        {"do": "shake", "value": 0.06, "time": 0.8},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Tanganku nggak berhenti gemetar. Semua orang pasti lagi lihat ke sini."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Aku harus keluar. Sekarang."},
+        {"do": "panicPlay", "time": 6, "x": 870, "lines": ["Tanganku gemetar", "Semua orang melihatku", "Aku harus keluar"]},
+        {"do": "fade", "to": 1, "time": 0.35},
+        {"do": "wait", "time": 0.4},
+        {"do": "event", "name": "sfx:classDoor"},
+        {"do": "shake", "value": 0.1, "time": 0.3},
+        {"do": "wait", "time": 0.5},
+        {"do": "say", "who": "Pengawas", "text": "Lho, Mbak? Mbak mau ke mana? Ujiannya belum selesai!"},
+        {"do": "card", "text": "Hari itu Rein keluar dari ruang ujian dengan lembar jawaban yang masih kosong. Ia tidak pernah kembali ke kelas itu, dan tidak menceritakannya kepada siapa pun."},
+        {"do": "panic", "value": 0},
+        {"do": "zoom", "value": 0},
+        {"do": "teleport", "x": -356, "y": 23},
+        {"do": "cameraFollow"},
+        {"do": "wait", "time": 1.2},
+        {"do": "card", "text": "Kaki Gunung Sauh. Pukul sebelas malam."},
+        {"do": "card", "text": "Kata orang, siapa pun yang berhasil sampai di puncak gunung ini bisa meninggalkan beban pikirannya di sana."},
+        {"do": "card", "text": "Rein, 19 tahun. Anak pertama. Penerima beasiswa."},
+        {"do": "card", "text": "Di keluarganya, gagal bukan pilihan. Di kampusnya, ia dikenal sebagai orang yang tidak pernah mengeluh."},
+        {"do": "card", "text": "Sudah berminggu-minggu ia tidak bisa tidur nyenyak."},
+        {"do": "fade", "to": 0, "time": 2.5},
+        {"do": "wait", "time": 1.2},
+        {"do": "camera", "x": -330, "y": 33},
+        {"do": "wait", "time": 2.6},
+        {"do": "camera", "x": -352, "y": 29},
+        {"do": "zoom", "value": 1.6},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "Rein", "text": "Gunung Sauh. Akhirnya sampai juga."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Udah berminggu-minggu aku cuma tidur dua jam. Tiap merem, kepalaku langsung muter ulang ruang ujian itu."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Di depan Ibu aku senyum. Di grup kelas aku pura-pura sibuk. Capek banget rasanya."},
+        {"do": "say", "who": "Rein", "text": "Kalau legendanya benar, aku cuma butuh satu malam. Naik, tinggalkan semuanya di puncak, lalu turun."},
+        {"do": "say", "who": "Rein", "text": "Habis itu hidupku balik normal. Semoga."},
+        {"do": "wait", "time": 0.8},
+        {"do": "zoom", "value": 0},
+        {"do": "cameraFollow"},
+        {"do": "wait", "time": 0.6}
+      ]
+    },
+    {
+      "id": "pembuka_telepon",
+      "type": "cutscene",
+      "steps": [
+        {"do": "wait", "time": 0.3},
+        {"do": "zoom", "value": 1.8},
+        {"do": "phone", "who": "Ibu", "name": "tolak", "time": 3.2},
+        {"do": "wait", "time": 0.6},
+        {"do": "message", "header": "Ibu", "text": "nak, sudah makan belum? minggu depan ujian akhir semester kan"},
+        {"do": "message", "header": "Ibu", "text": "nala nanya-nanya tentang kamu terus. katanya dia mau kuliah di kampus yang sama"},
+        {"do": "message", "header": "Ibu", "text": "kemarin pakde nanya kabar kamu. ibu bilang kamu aman dan nilaimu bagus terus. bapak pasti bangga"},
+        {"do": "wait", "time": 0.8},
+        {"do": "panic", "value": 0.25},
+        {"do": "event", "name": "musik:senyap"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Tiga pesan. Belum ada satu pun yang kubalas."},
+        {"do": "say", "who": "Rein", "text": "Ibu kira semuanya baik-baik saja. Aku nggak sanggup membalasnya."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Minggu depan Ibu pasti nanya hasil ujian. Alasanku udah habis."},
+        {"do": "panic", "value": 0},
+        {"do": "event", "name": "pose:menunduk"},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "...Maaf, Bu."},
+        {"do": "wait", "time": 1.0}
+      ]
+    },
+    {
+      "id": "prolog",
+      "type": "cutscene",
+      "steps": [
+        {"do": "walk", "x": -226},
+        {"do": "wait", "time": 0.5},
+        {"do": "zoom", "value": 1.5},
+        {"do": "say", "who": "Mbah Sum", "text": "Lho, Nak. Malam-malam begini mau naik gunung? Sendirian pula?"},
+        {"do": "say", "who": "Rein", "text": "Iya, Mbah. Katanya kalau sampai puncak, beban kita bisa ditinggal di sana, ya?"},
+        {"do": "say", "who": "Mbah Sum", "text": "Ya ampun. Jadi kamu percaya cerita itu."},
+        {"do": "say", "who": "Mbah Sum", "text": "Sudah banyak yang naik ke sini gara-gara cerita itu, Nak."},
+        {"do": "say", "who": "Mbah Sum", "text": "Tapi Mbah ini belum pernah lihat ada yang turun dengan tangan kosong."},
+        {"do": "say", "who": "Rein", "text": "Maksudnya gimana, Mbah?"},
+        {"do": "actor", "id": "mbah", "x": -221.5, "speed": 1.5},
+        {"do": "wait", "time": 0.3},
+        {"do": "say", "who": "Mbah Sum", "text": "Bebannya ya tetap dibawa pulang. Cuma pindah tempat saja. Makanya, bawa ini dulu."},
+        {"do": "say", "who": "Mbah Sum", "text": "Ini pasak tambat punya almarhum suami Mbah. Kalau di atas nanti kepalamu mulai ruwet, tancapkan ke tanah."},
+        {"do": "notice", "header": "Pasak tambat tua didapat", "text": "Kalau kepalamu mulai kacau, tancapkan pasaknya ke tanah."},
+        {"do": "say", "who": "Mbah Sum", "text": "Satu lagi. Nanti kamu ketemu jembatan tua. Kalau kakimu gemetar di tengah, jangan berhenti."},
+        {"do": "say", "who": "Mbah Sum", "text": "Yang jatuh itu malah yang berhenti di tengah. Melesat terus saja, ya."},
+        {"do": "say", "who": "Mbah Sum", "text": "Lho, besok kan hari Rabu. Kamu nggak kuliah?"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "...Lagi libur, Mbah."},
+        {"do": "say", "who": "Mbah Sum", "text": "Libur kok matanya kayak orang nggak tidur seminggu."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Sebenarnya, Mbah... aku..."},
+        {"do": "say", "who": "Mbah Sum", "text": "Hm?"},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "...Nggak apa-apa, Mbah. Lupakan saja."},
+        {"do": "say", "who": "Mbah Sum", "text": "Ya sudah. Tapi kalau berat, jangan dipikul sendirian, Nak."},
+        {"do": "actor", "id": "mbah", "x": -219, "speed": 1.5},
+        {"do": "face", "id": "mbah", "value": -1},
+        {"do": "wait", "time": 0.8},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "zoom", "value": 2.1},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "Mbah Sum", "text": "Di atas nanti kamu bakal ketemu sesuatu. Dia ngomong pakai suara yang paling kamu takuti."},
+        {"do": "say", "who": "Mbah Sum", "text": "Jangan lari. Tanya balik saja: yang dia bilang itu benar, nggak?"},
+        {"do": "wait", "time": 1.2},
+        {"do": "zoom", "value": 0},
+        {"do": "wait", "time": 0.8},
+        {"do": "notice", "header": "Tujuan: puncak Gunung Sauh", "text": "Naik sampai puncak dan tinggalkan bebanmu di sana."},
+        {"do": "fade", "to": 1, "time": 1.2},
+        {"do": "card", "text": "<size=170%><b>R E I N</b></size>"},
+        {"do": "event", "name": "chapter:1"},
+        {"do": "fade", "to": 0, "time": 1.2}
+      ]
+    }
+  ],
+  "whispers": [
+    {"id": "jalan_setapak_1", "lines": [{"who": "Rein", "text": "Pasak dari Mbah Sum berat juga di saku jaketku."}, {"who": "Rein", "text": "Katanya buat pegangan kalau kepalaku mulai kacau. Semoga nggak perlu kupakai."}]},
+    {"id": "jalan_setapak_2", "lines": [{"who": "Rein", "text": "Kata orang, dari puncak sini lampu kota kelihatan kayak bintang."}, {"who": "Rein", "text": "Kapan ya terakhir kali aku lihat bintang tanpa kepikiran nilai?"}]},
+    {"id": "jalan_setapak_3", "lines": [{"who": "Rein", "text": "Pohonnya makin rapat. Lampu desa udah nggak kelihatan."}, {"who": "Rein", "text": "Dikit lagi. Sampai atas, semuanya selesai... semoga."}]},
+    {
+      "id": "pembuka_gang",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Rumah-rumah udah gelap semua. Semua orang udah tidur. Kecuali aku."
+        }
+      ]
+    },
+    {
+      "id": "pembuka_sendiri",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Untung nggak ada yang tahu aku ke sini."
+        }
+      ]
+    },
+    {
+      "id": "pembuka_warung",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Jam segini masih ada warung yang buka?"
+        }
+      ]
+    }
+  ]
+}

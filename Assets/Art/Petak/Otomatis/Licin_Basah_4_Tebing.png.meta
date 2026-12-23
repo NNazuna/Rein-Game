@@ -1,0 +1,2568 @@
+fileFormatVersion: 2
+guid: 990d2767056c4b3d9a86b54c7fdcef76
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1137499716778612457
+    second: Batu_4_Tebing_0
+  - first:
+      213: 6573853659677132089
+    second: Batu_4_Tebing_16
+  - first:
+      213: -6541368738915896973
+    second: Batu_4_Tebing_17
+  - first:
+      213: -8653512636259851200
+    second: Batu_4_Tebing_18
+  - first:
+      213: 5385182790930098687
+    second: Batu_4_Tebing_19
+  - first:
+      213: 943157162637330107
+    second: Batu_4_Tebing_20
+  - first:
+      213: 8280176308849718732
+    second: Batu_4_Tebing_21
+  - first:
+      213: -4778560251656001886
+    second: Batu_4_Tebing_22
+  - first:
+      213: 1875412855305251615
+    second: Batu_4_Tebing_23
+  - first:
+      213: -8970291715165348395
+    second: Batu_4_Tebing_24
+  - first:
+      213: 3527685726870159205
+    second: Batu_4_Tebing_25
+  - first:
+      213: 7857398951820456378
+    second: Batu_4_Tebing_26
+  - first:
+      213: -2148444082258887633
+    second: Batu_4_Tebing_27
+  - first:
+      213: 2237541452937298660
+    second: Batu_4_Tebing_28
+  - first:
+      213: -7370513732624732088
+    second: Batu_4_Tebing_29
+  - first:
+      213: -1702801742986810878
+    second: Batu_4_Tebing_30
+  - first:
+      213: 3396918555807790220
+    second: Batu_4_Tebing_31
+  - first:
+      213: -3115501127949893743
+    second: Batu_4_Tebing_32
+  - first:
+      213: 3492614391882703504
+    second: Batu_4_Tebing_33
+  - first:
+      213: -6990839766862648951
+    second: Batu_4_Tebing_34
+  - first:
+      213: -7800854625308171938
+    second: Batu_4_Tebing_35
+  - first:
+      213: 5715228520784754576
+    second: Batu_4_Tebing_36
+  - first:
+      213: 3245495271011709126
+    second: Batu_4_Tebing_37
+  - first:
+      213: 410580905652675171
+    second: Batu_4_Tebing_38
+  - first:
+      213: -1167766603350458318
+    second: Batu_4_Tebing_39
+  - first:
+      213: 563399949579398053
+    second: Batu_4_Tebing_40
+  - first:
+      213: 970550657040299721
+    second: Batu_4_Tebing_41
+  - first:
+      213: -3720232722275725528
+    second: Batu_4_Tebing_42
+  - first:
+      213: -7665946957076468184
+    second: Batu_4_Tebing_43
+  - first:
+      213: 2802170407046959725
+    second: Batu_4_Tebing_44
+  - first:
+      213: -2885016616409983047
+    second: Batu_4_Tebing_45
+  - first:
+      213: 4720628389375902716
+    second: Batu_4_Tebing_46
+  - first:
+      213: 690947958161863066
+    second: Batu_4_Tebing_47
+  - first:
+      213: 5931704333996842228
+    second: Batu_4_Tebing_48
+  - first:
+      213: -5120634146174462197
+    second: Batu_4_Tebing_49
+  - first:
+      213: 4231800713066802280
+    second: Batu_4_Tebing_50
+  - first:
+      213: -3958996137981138428
+    second: Batu_4_Tebing_51
+  - first:
+      213: 3133426536203503680
+    second: Batu_4_Tebing_52
+  - first:
+      213: -3048884702226674176
+    second: Batu_4_Tebing_53
+  - first:
+      213: -8915340134930630028
+    second: Batu_4_Tebing_54
+  - first:
+      213: 3181981907954573543
+    second: Batu_4_Tebing_55
+  - first:
+      213: -2785218520548760424
+    second: Batu_4_Tebing_56
+  - first:
+      213: -2362704371635430303
+    second: Batu_4_Tebing_57
+  - first:
+      213: -8022366550280135702
+    second: Batu_4_Tebing_58
+  - first:
+      213: -5594998931762224699
+    second: Batu_4_Tebing_59
+  - first:
+      213: 1923561324859208923
+    second: Batu_4_Tebing_60
+  - first:
+      213: -6053290779696860165
+    second: Batu_4_Tebing_61
+  - first:
+      213: 3149111435318649206
+    second: Batu_4_Tebing_62
+  - first:
+      213: 6276097152126874576
+    second: Batu_4_Tebing_63
+  - first:
+      213: -5487293665428214058
+    second: Batu_4_Tebing_64
+  - first:
+      213: 2580934737054911228
+    second: Batu_4_Tebing_65
+  - first:
+      213: 1547249697810151950
+    second: Batu_4_Tebing_66
+  - first:
+      213: -7244422094402597954
+    second: Batu_4_Tebing_67
+  - first:
+      213: 1438475455015718948
+    second: Batu_4_Tebing_68
+  - first:
+      213: -4760563141748538421
+    second: Batu_4_Tebing_69
+  - first:
+      213: 2993905669201098203
+    second: Batu_4_Tebing_70
+  - first:
+      213: -3121996070091741411
+    second: Batu_4_Tebing_71
+  - first:
+      213: -8676959088358979267
+    second: Batu_4_Tebing_72
+  - first:
+      213: 7160876689130429142
+    second: Batu_4_Tebing_73
+  - first:
+      213: -1032519062489406048
+    second: Batu_4_Tebing_74
+  - first:
+      213: 1266278821176061946
+    second: Batu_4_Tebing_75
+  - first:
+      213: -1983281952607774932
+    second: Batu_4_Tebing_76
+  - first:
+      213: -7488933165500426379
+    second: Batu_4_Tebing_77
+  - first:
+      213: -7959422100569620357
+    second: Batu_4_Tebing_78
+  - first:
+      213: -5644591440627171596
+    second: Batu_4_Tebing_79
+  - first:
+      213: 7873356278634499024
+    second: Batu_4_Tebing_80
+  - first:
+      213: -4669094472498266204
+    second: Batu_4_Tebing_81
+  - first:
+      213: 3946455486308853666
+    second: Batu_4_Tebing_82
+  - first:
+      213: -6707340559808132389
+    second: Batu_4_Tebing_83
+  - first:
+      213: 2281085748105895351
+    second: Batu_4_Tebing_84
+  - first:
+      213: -1324670240741976875
+    second: Batu_4_Tebing_85
+  - first:
+      213: 305905334651887172
+    second: Batu_4_Tebing_86
+  - first:
+      213: -7080109295059598265
+    second: Batu_4_Tebing_87
+  - first:
+      213: 6687774448190812919
+    second: Batu_4_Tebing_88
+  - first:
+      213: -3746354357403130174
+    second: Batu_4_Tebing_89
+  - first:
+      213: 1154897815803069990
+    second: Batu_4_Tebing_90
+  - first:
+      213: 6020330670669574534
+    second: Batu_4_Tebing_91
+  - first:
+      213: 7716822911059287189
+    second: Batu_4_Tebing_92
+  - first:
+      213: 4605114453822707264
+    second: Batu_4_Tebing_93
+  - first:
+      213: -6625558541991751525
+    second: Batu_4_Tebing_94
+  - first:
+      213: 3512204141190063787
+    second: Batu_4_Tebing_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Batu_4_Tebing_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719ad49c80ac630f0800000000000000
+      internalID: -1137499716778612457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07cd2b7c39236db0800000000000000
+      internalID: -4799947438105442549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ea5fab40f7654a0800000000000000
+      internalID: -6604952145198993839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7d049214146d650800000000000000
+      internalID: 6257260480398677955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313ac750c96cbfb20800000000000000
+      internalID: 3169345136194528019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11e12f0d6e6d8c00800000000000000
+      internalID: 904500514855706908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7fffc2ee2b78270800000000000000
+      internalID: 8252761578206656451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715ab571aba0c47e0800000000000000
+      internalID: -1780035958346111721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e126c90cf65438c0800000000000000
+      internalID: -4020492926839283223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f123352d307d310800000000000000
+      internalID: 1429615608587231073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04682976630ae9dc0800000000000000
+      internalID: -3630288094087707072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1395bde81f3605e70800000000000000
+      internalID: 9101884736050780465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5139cbcb5ede78020800000000000000
+      internalID: 2344103702039401237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab34325921faa8a60800000000000000
+      internalID: 7677141009152820154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_14
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a5b60f8a78be370800000000000000
+      internalID: 8352919093546539542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe36bdd9c13e9f6d0800000000000000
+      internalID: -2956081968345029649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935057ed2150b3b50800000000000000
+      internalID: 6573853659677132089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b2142ac36835a0800000000000000
+      internalID: -6541368738915896973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_18
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044a0680b1c88e780800000000000000
+      internalID: -8653512636259851200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff96fe767330cba40800000000000000
+      internalID: 5385182790930098687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60d5e3174c61d00800000000000000
+      internalID: 943157162637330107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5b79e8b7819e270800000000000000
+      internalID: 8280176308849718732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_22
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a62e3ed4c42fadb0800000000000000
+      internalID: -4778560251656001886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1baba73e0ec60a10800000000000000
+      internalID: 1875412855305251615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd90f1363f138380800000000000000
+      internalID: -8970291715165348395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fbf456a7bd4f030800000000000000
+      internalID: 3527685726870159205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1f8c567b61b0d60800000000000000
+      internalID: 7857398951820456378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_27
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c3b297d713f22e0800000000000000
+      internalID: -2148444082258887633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e20a80b8185d0f10800000000000000
+      internalID: 2237541452937298660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840b3c29fcca6b990800000000000000
+      internalID: -7370513732624732088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20aea5a26de6e58e0800000000000000
+      internalID: -1702801742986810878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_31
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c843bd9cd67442f20800000000000000
+      internalID: 3396918555807790220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fb7331b3483c4d0800000000000000
+      internalID: -3115501127949893743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092e595e842487030800000000000000
+      internalID: 3492614391882703504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_34
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9892a76654c8bfe90800000000000000
+      internalID: -6990839766862648951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e512b0a8c0ccdb390800000000000000
+      internalID: -7800854625308171938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0977e8f1f02905f40800000000000000
+      internalID: 5715228520784754576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0fcdce0c05a0d20800000000000000
+      internalID: 3245495271011709126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_38
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3626cf8882da2b500800000000000000
+      internalID: 410580905652675171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_39
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2304bba16724bcfe0800000000000000
+      internalID: -1167766603350458318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab2725e44991d700800000000000000
+      internalID: 563399949579398053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_41
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6b86d2ea6187d00800000000000000
+      internalID: 970550657040299721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_42
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f88fabc041f5cc0800000000000000
+      internalID: -3720232722275725528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e6874cbd51d9590800000000000000
+      internalID: -7665946957076468184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d625520832f43e620800000000000000
+      internalID: 2802170407046959725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_45
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b798cf3cac56f7d0800000000000000
+      internalID: -2885016616409983047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_46
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf30069528a038140800000000000000
+      internalID: 4720628389375902716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_47
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91f484d18db69900800000000000000
+      internalID: 690947958161863066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcd68c0aa5a15250800000000000000
+      internalID: 5931704333996842228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b071984df5adfe8b0800000000000000
+      internalID: -5120634146174462197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_50
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c6796d3506aba30800000000000000
+      internalID: 4231800713066802280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40aad78fcf1de09c0800000000000000
+      internalID: -3958996137981138428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048413445da2c7b20800000000000000
+      internalID: 3133426536203503680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_53
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e08aa548f20b5d0800000000000000
+      internalID: -3048884702226674176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a3dadf169564480800000000000000
+      internalID: -8915340134930630028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e02a59bfaba82c20800000000000000
+      internalID: 3181981907954573543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_56
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8942ad4238ae859d0800000000000000
+      internalID: -2785218520548760424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_57
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c586364ecf53fd0800000000000000
+      internalID: -2362704371635430303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_58
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb93987024daa090800000000000000
+      internalID: -8022366550280135702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_59
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c16f997d129a52b0800000000000000
+      internalID: -5594998931762224699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4b9ef55dcd1ba10800000000000000
+      internalID: 1923561324859208923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_61
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3750a8b146efba0800000000000000
+      internalID: -6053290779696860165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_62
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671e94c6a24e3bb20800000000000000
+      internalID: 3149111435318649206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_63
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3fc509b1d291750800000000000000
+      internalID: 6276097152126874576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_64
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de66e5fb7739d3b0800000000000000
+      internalID: -5487293665428214058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_65
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfacf9e087251d320800000000000000
+      internalID: 2580934737054911228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_66
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0afdc8076fe87510800000000000000
+      internalID: 1547249697810151950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_67
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb442cdc74a67b90800000000000000
+      internalID: -7244422094402597954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_68
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42094521ecd76f310800000000000000
+      internalID: 1438475455015718948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_69
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3c24d8b051fedb0800000000000000
+      internalID: -4760563141748538421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd572cff75d7c8920800000000000000
+      internalID: 2993905669201098203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_71
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1724048d117ca4d0800000000000000
+      internalID: -3121996070091741411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_72
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3904cf7eaf359780800000000000000
+      internalID: -8676959088358979267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_73
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da9ef7a86b806360800000000000000
+      internalID: 7160876689130429142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_74
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5ef781261cba1f0800000000000000
+      internalID: -1032519062489406048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_75
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affaccaf0e9b29110800000000000000
+      internalID: 1266278821176061946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_76
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27de5d6297f974e0800000000000000
+      internalID: -1983281952607774932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_77
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57794bbc6f6f11890800000000000000
+      internalID: -7488933165500426379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_78
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70872635c37a8190800000000000000
+      internalID: -7959422100569620357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_79
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fef437bdf16aa1b0800000000000000
+      internalID: -5644591440627171596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbc91212d7c34d60800000000000000
+      internalID: 7873356278634499024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_81
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af3000b05b043fb0800000000000000
+      internalID: -4669094472498266204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_82
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7a4570b50a4c630800000000000000
+      internalID: 3946455486308853666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_83
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda01114c4dbae2a0800000000000000
+      internalID: -6707340559808132389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_84
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdde06f66b08af10800000000000000
+      internalID: 2281085748105895351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_85
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d41b083f63dd9de0800000000000000
+      internalID: -1324670240741976875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_86
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e92d6f74bce3400800000000000000
+      internalID: 305905334651887172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_87
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7440801bb166ebd90800000000000000
+      internalID: -7080109295059598265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_88
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2f8526d6fbfcc50800000000000000
+      internalID: 6687774448190812919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_89
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6ef3c9f86420cc0800000000000000
+      internalID: -3746354357403130174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_90
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62601dec175070010800000000000000
+      internalID: 1154897815803069990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_91
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68136af09d28c8350800000000000000
+      internalID: 6020330670669574534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_92
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cd8485d89a71b60800000000000000
+      internalID: 7716822911059287189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_93
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0469e126237a8ef30800000000000000
+      internalID: 4605114453822707264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_94
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90d60a1c994d04a0800000000000000
+      internalID: -6625558541991751525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_4_Tebing_95
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba62a46de0bddb030800000000000000
+      internalID: 3512204141190063787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Batu_4_Tebing_0: -1137499716778612457
+      Batu_4_Tebing_1: -4799947438105442549
+      Batu_4_Tebing_10: -3630288094087707072
+      Batu_4_Tebing_11: 9101884736050780465
+      Batu_4_Tebing_12: 2344103702039401237
+      Batu_4_Tebing_13: 7677141009152820154
+      Batu_4_Tebing_14: 8352919093546539542
+      Batu_4_Tebing_15: -2956081968345029649
+      Batu_4_Tebing_16: 6573853659677132089
+      Batu_4_Tebing_17: -6541368738915896973
+      Batu_4_Tebing_18: -8653512636259851200
+      Batu_4_Tebing_19: 5385182790930098687
+      Batu_4_Tebing_2: -6604952145198993839
+      Batu_4_Tebing_20: 943157162637330107
+      Batu_4_Tebing_21: 8280176308849718732
+      Batu_4_Tebing_22: -4778560251656001886
+      Batu_4_Tebing_23: 1875412855305251615
+      Batu_4_Tebing_24: -8970291715165348395
+      Batu_4_Tebing_25: 3527685726870159205
+      Batu_4_Tebing_26: 7857398951820456378
+      Batu_4_Tebing_27: -2148444082258887633
+      Batu_4_Tebing_28: 2237541452937298660
+      Batu_4_Tebing_29: -7370513732624732088
+      Batu_4_Tebing_3: 6257260480398677955
+      Batu_4_Tebing_30: -1702801742986810878
+      Batu_4_Tebing_31: 3396918555807790220
+      Batu_4_Tebing_32: -3115501127949893743
+      Batu_4_Tebing_33: 3492614391882703504
+      Batu_4_Tebing_34: -6990839766862648951
+      Batu_4_Tebing_35: -7800854625308171938
+      Batu_4_Tebing_36: 5715228520784754576
+      Batu_4_Tebing_37: 3245495271011709126
+      Batu_4_Tebing_38: 410580905652675171
+      Batu_4_Tebing_39: -1167766603350458318
+      Batu_4_Tebing_4: 3169345136194528019
+      Batu_4_Tebing_40: 563399949579398053
+      Batu_4_Tebing_41: 970550657040299721
+      Batu_4_Tebing_42: -3720232722275725528
+      Batu_4_Tebing_43: -7665946957076468184
+      Batu_4_Tebing_44: 2802170407046959725
+      Batu_4_Tebing_45: -2885016616409983047
+      Batu_4_Tebing_46: 4720628389375902716
+      Batu_4_Tebing_47: 690947958161863066
+      Batu_4_Tebing_48: 5931704333996842228
+      Batu_4_Tebing_49: -5120634146174462197
+      Batu_4_Tebing_5: 904500514855706908
+      Batu_4_Tebing_50: 4231800713066802280
+      Batu_4_Tebing_51: -3958996137981138428
+      Batu_4_Tebing_52: 3133426536203503680
+      Batu_4_Tebing_53: -3048884702226674176
+      Batu_4_Tebing_54: -8915340134930630028
+      Batu_4_Tebing_55: 3181981907954573543
+      Batu_4_Tebing_56: -2785218520548760424
+      Batu_4_Tebing_57: -2362704371635430303
+      Batu_4_Tebing_58: -8022366550280135702
+      Batu_4_Tebing_59: -5594998931762224699
+      Batu_4_Tebing_6: 8252761578206656451
+      Batu_4_Tebing_60: 1923561324859208923
+      Batu_4_Tebing_61: -6053290779696860165
+      Batu_4_Tebing_62: 3149111435318649206
+      Batu_4_Tebing_63: 6276097152126874576
+      Batu_4_Tebing_64: -5487293665428214058
+      Batu_4_Tebing_65: 2580934737054911228
+      Batu_4_Tebing_66: 1547249697810151950
+      Batu_4_Tebing_67: -7244422094402597954
+      Batu_4_Tebing_68: 1438475455015718948
+      Batu_4_Tebing_69: -4760563141748538421
+      Batu_4_Tebing_7: -1780035958346111721
+      Batu_4_Tebing_70: 2993905669201098203
+      Batu_4_Tebing_71: -3121996070091741411
+      Batu_4_Tebing_72: -8676959088358979267
+      Batu_4_Tebing_73: 7160876689130429142
+      Batu_4_Tebing_74: -1032519062489406048
+      Batu_4_Tebing_75: 1266278821176061946
+      Batu_4_Tebing_76: -1983281952607774932
+      Batu_4_Tebing_77: -7488933165500426379
+      Batu_4_Tebing_78: -7959422100569620357
+      Batu_4_Tebing_79: -5644591440627171596
+      Batu_4_Tebing_8: -4020492926839283223
+      Batu_4_Tebing_80: 7873356278634499024
+      Batu_4_Tebing_81: -4669094472498266204
+      Batu_4_Tebing_82: 3946455486308853666
+      Batu_4_Tebing_83: -6707340559808132389
+      Batu_4_Tebing_84: 2281085748105895351
+      Batu_4_Tebing_85: -1324670240741976875
+      Batu_4_Tebing_86: 305905334651887172
+      Batu_4_Tebing_87: -7080109295059598265
+      Batu_4_Tebing_88: 6687774448190812919
+      Batu_4_Tebing_89: -3746354357403130174
+      Batu_4_Tebing_9: 1429615608587231073
+      Batu_4_Tebing_90: 1154897815803069990
+      Batu_4_Tebing_91: 6020330670669574534
+      Batu_4_Tebing_92: 7716822911059287189
+      Batu_4_Tebing_93: 4605114453822707264
+      Batu_4_Tebing_94: -6625558541991751525
+      Batu_4_Tebing_95: 3512204141190063787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

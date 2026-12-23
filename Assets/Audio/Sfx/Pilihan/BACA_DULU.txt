@@ -1,0 +1,36 @@
+CARA MENGGANTI SUARA (SFX) REIN
+================================
+1. Cari suara yang kamu suka (YouTube "no copyright sound effect", Pixabay, Freesound, dll.) dan dengarkan dulu.
+2. Simpan file ke folder ini dengan NAMA SLOT di bawah, format .wav / .mp3 / .ogg
+   (mis. lompat.mp3). File .m4a / .webm dari YouTube harus diubah dulu ke .mp3.
+3. Tulis sumbernya di SUMBER.txt (untuk daftar pustaka & kredit): nama_slot | link | pembuat | lisensi
+4. Di Unity: menu Rein > Pasang SFX Pilihan. Suara otomatis dipotong & disamakan kerasnya,
+   hasilnya bisa dicek di LAPORAN.txt. Slot yang tidak kamu isi tetap memakai suara lama.
+   Tidak perlu potong sendiri, asal bunyi utamanya ada di awal file.
+
+NAMA SLOT           DIPAKAI SAAT                                     KATA KUNCI PENCARIAN
+lompat              Rein melompat                                    jump sound effect platformer
+mendarat            mendarat di tanah                                soft footstep / landing sound
+melesat             melesat (dash)                                   short whoosh / swoosh
+pegangan            berpegangan ke dinding                           hand grab / cloth grab
+jatuh               kena duri / jatuh ke jurang                      hurt / hit impact
+muncul              muncul lagi di checkpoint                        magic appear / soft pop
+tancap_pasak        menancapkan pasak                                metal stake hit / pickaxe
+tarik_pasak         menarik pasak kembali                            reverse whoosh / pull
+sampai_pasak        Rein sampai di pasak                             soft thud
+pasak_patah         pasak lepas / patah                              metal snap / break
+sentuh_bintang      menyentuh bintang                                sparkle / twinkle
+dapat_bintang       bintang terkumpul                                collect item chime
+papan_runtuh        papan runtuh                                     wood break / crumble
+tanah_retak         tanah retak sebelum Rein jatuh                   rock crack / ground crack
+pintu               pintu terbuka                                    door open
+cincin              cincin pembuka gerbang                           bell chime
+rahasia             rahasia ditemukan / Gema muncul                  mysterious reveal / shimmer
+piring              piring (kenangan di dapur)                       plate clink
+menu_geser          pindah pilihan di menu                           ui hover / soft click
+menu_pilih          memilih di menu                                  ui confirm
+dialog              suara dialog per huruf (KOSONG = suara bawaan gaya Celeste) dialogue blip / voice blip
+hp_getar            HP bergetar saat pesan Ibu masuk                 phone vibrate
+hp_dering           HP berdering saat Ibu menelepon: SATU dering saja phone ringtone
+detak_jantung       detak jantung saat cemas: SATU detak (lub-dub) saja single heartbeat
+hujan               hujan saat kejaran (diulang terus, jadi pilih yang bisa di-loop) rain loop ambience

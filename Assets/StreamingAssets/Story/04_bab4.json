@@ -1,0 +1,425 @@
+{
+  "scenes": [
+    {
+      "id": "b4_kenangan",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0.8},
+        {"do": "event", "name": "memory_on"},
+        {"do": "card", "text": "Satu semester lalu.\nUjian Akhir Semester. Ruang 3.04."},
+        {"do": "teleport", "x": 846.5, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "fade", "to": 0, "time": 1.0},
+        {"do": "say", "who": "Pengawas", "text": "Waktu kalian sembilan puluh menit. Silakan dimulai."},
+        {"do": "say", "who": "Rein", "text": "Nomor satu... ini aku tahu. Semalam udah kubaca."},
+        {"do": "event", "name": "pose:gemetar"},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Kalau Indeks Prestasi Kumulatif (IPK)-ku turun, beasiswaku dicabut... terus Ibu gimana?"},
+        {"do": "event", "name": "pose:"},
+        {"do": "panicPlay", "time": 8, "x": 870, "lines": ["Tanganku gemetar", "Semua orang melihatku", "Beasiswaku bisa dicabut", "Cincin Ibu...", "Nala...", "Bapak...", "Aku harus keluar", "Aku tidak sanggup lagi"]},
+        {"do": "flash", "time": 0.6},
+        {"do": "panic", "value": 0},
+        {"do": "say", "who": "", "text": "Lembar jawaban Rein masih kosong waktu ia berlari keluar ruangan."},
+        {"do": "fade", "to": 1, "time": 0.8},
+        {"do": "card", "text": "Tiga minggu kemudian."},
+        {"do": "message", "header": "Surel Kampus", "text": "Dengan berat hati kami sampaikan bahwa beasiswa Saudari dicabut karena nilai Indeks Prestasi Kumulatif (IPK) berada di bawah syarat minimal."},
+        {"do": "say", "who": "Rein", "text": "Habis surel itu, aku ngurus cuti diam-diam. Nggak bilang siapa-siapa. Uang kos dari Ibu tetap masuk tiap bulan."},
+        {"do": "say", "who": "Rein", "text": "Tiap Minggu Ibu nelepon, dan aku jawab: \"Lancar, Bu.\""},
+        {"do": "event", "name": "memory_off"},
+        {"do": "teleport", "x": 690, "y": 49},
+        {"do": "cameraFollow"},
+        {"do": "wait", "time": 0.4},
+        {"do": "fade", "to": 0, "time": 1.2},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Rein", "text": "Pokoknya Gema harus kutinggal di puncak. Habis itu aku balik kuliah, beres. Nggak ada yang perlu tahu."}
+      ]
+    },
+    {
+      "id": "b4_serangan_mulai",
+      "type": "cutscene",
+      "steps": [
+        {"do": "camera", "x": 701, "y": 118.5},
+        {"do": "event", "name": "sfx:gema"},
+        {"do": "shake", "value": 0.08, "time": 0.5},
+        {"do": "say", "who": "Gema", "text": "Jangan naik lagi, Rein."},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Gema... minggir. Aku cuma mau sampai puncak."},
+        {"do": "say", "who": "Gema", "text": "Puncak? Selembar soal ujian aja nggak bisa kamu selesaikan."},
+        {"do": "say", "who": "Gema", "text": "Dengar lagi semua yang selama ini kamu pikirin sendirian. Biar kamu ingat kenapa harus berhenti."},
+        {"do": "shake", "value": 0.12, "time": 0.6},
+        {"do": "say", "who": "", "text": "Pikiran-pikiran Rein meluncur ke arahnya. Lompati yang rendah, tetap di tanah atau merunduk saat yang tinggi lewat. Pikiran tidak perlu dilawan, cukup dilalui."},
+        {"do": "cameraFollow"}
+      ]
+    },
+    {
+      "id": "b4_serangan_akhir",
+      "type": "cutscene",
+      "steps": [
+        {"do": "camera", "x": 708, "y": 118.5},
+        {"do": "say", "who": "Gema", "text": "...Kenapa kamu nggak berhenti juga?"},
+        {"do": "say", "who": "Rein", "mood": "tekad", "text": "Karena semua itu cuma pikiran. Kerasa benar, tapi belum tentu kenyataan."},
+        {"do": "say", "who": "Gema", "text": "...Tebing di depan jauh lebih tinggi. Kamu nggak akan sanggup."},
+        {"do": "cameraFollow"}
+      ]
+    },
+    {
+      "id": "b4_tebing",
+      "type": "cutscene",
+      "steps": [
+        {"do": "walk", "x": 717.6},
+        {"do": "wait", "time": 0.4},
+        {"do": "event", "name": "sfx:gema"},
+        {"do": "face", "id": "gema4", "value": 1},
+        {"do": "actorFade", "id": "gema4", "to": 1, "time": 1.0},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "camera", "x": 719, "y": 116},
+        {"do": "zoom", "value": 1.4},
+        {"do": "say", "who": "Gema", "text": "Kamu tetap mau naik, Rein?"},
+        {"do": "say", "who": "Rein", "text": "Iya. Ke atas. Biar kamu kutinggal di sana."},
+        {"do": "say", "who": "Gema", "text": "Ninggalin aku? Dari tadi kakimu gemetar terus. Kamu nggak akan kuat."},
+        {"do": "walk", "x": 718.2},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Itu gara-gara kamu! Tiap aku mau maju, kamu teriak duluan."},
+        {"do": "say", "who": "Gema", "text": "Aku teriak biar kamu selamat. Ingat ruang ujian? Kalau kamu tetap duduk di sana, kamu nggak perlu—"},
+        {"do": "shake", "value": 0.1, "time": 0.4},
+        {"do": "walk", "x": 718.8},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Aku kabur dari ruang ujian itu gara-gara KAMU!"},
+        {"do": "say", "who": "Gema", "text": "Sekarang mau kabur dari Ibu juga? Bohong terus tiap Minggu?"},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "...Diam."},
+        {"do": "walk", "x": 719.5},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "camera", "x": 721, "y": 113},
+        {"do": "event", "name": "sfx:crumble"},
+        {"do": "event", "name": "sfx:rocks"},
+        {"do": "shake", "value": 0.04, "time": 0.4},
+        {"do": "wait", "time": 0.8},
+        {"do": "camera", "x": 719, "y": 116},
+        {"do": "say", "who": "Gema", "text": "Rein, jangan ke pinggir. Tanahnya rapuh."},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Nggak usah sok peduli! Aku bisa naik sendiri!"},
+        {"do": "event", "name": "sfx:plant"},
+        {"do": "actorFade", "id": "tali", "to": 1, "time": 0.4},
+        {"do": "wait", "time": 0.5},
+        {"do": "event", "name": "sfx:crack"},
+        {"do": "shake", "value": 0.06, "time": 0.5},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Gema", "text": "REIN—"},
+        {"do": "event", "name": "sfx:crumble"},
+        {"do": "event", "name": "fx:debris"},
+        {"do": "shake", "value": 0.35, "time": 1.0},
+        {"do": "flash", "time": 0.5},
+        {"do": "wait", "time": 0.5},
+        {"do": "fade", "to": 1, "time": 0.4},
+        {"do": "event", "name": "flag:pasak_hilang"},
+        {"do": "actorFade", "id": "gema4", "to": 0, "time": 0},
+        {"do": "actorFade", "id": "tali", "to": 0, "time": 0},
+        {"do": "wait", "time": 0.6},
+        {"do": "teleport", "x": 732, "y": 49},
+        {"do": "wait", "time": 2.4}
+      ]
+    },
+    {
+      "id": "b4_jurang",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0},
+        {"do": "actor", "id": "gema_gelap", "x": 1.8, "fromRein": true, "speed": 0},
+        {"do": "actor", "id": "gema_terang", "x": 1.8, "fromRein": true, "speed": 0},
+        {"do": "face", "id": "gema_gelap", "value": -1},
+        {"do": "face", "id": "gema_terang", "value": -1},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Gema", "text": "Rein..."},
+        {"do": "say", "who": "Gema", "text": "Rein! Bangun!"},
+        {"do": "say", "who": "Gema", "text": "Buka matamu. Pelan-pelan."},
+        {"do": "fade", "to": 0.45, "time": 1.2},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Aduh... aku jatuh?"},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Pasakku... mana pasakku?"},
+        {"do": "face", "id": "rein", "value": -1},
+        {"do": "wait", "time": 0.6},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Rein", "text": "Nggak ada. Pasti ketinggalan di atas waktu tanahnya ambrol."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Itu pasak almarhum suami Mbah Sum. Dan aku menghilangkannya."},
+        {"do": "say", "who": "Rein", "text": "Terus aku naik pakai apa? Tanpa pasak, tebing setinggi itu nggak mungkin kupanjat."},
+        {"do": "event", "name": "sfx:gema"},
+        {"do": "actorFade", "id": "gema_gelap", "to": 1, "time": 1.0},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Gema", "text": "Udah kubilang, jangan ke pinggir."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Tulisan di batu candi juga bilang gitu: tanahnya rapuh. Aku aja yang nggak mau dengar."},
+        {"do": "event", "name": "musik:senyap"},
+        {"do": "event", "name": "pose:duduk"},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Puas? Sekarang aku beneran terjebak."},
+        {"do": "say", "who": "Gema", "text": "Nggak. Aku nggak pernah pengin kamu jatuh."},
+        {"do": "say", "who": "Rein", "mood": "marah", "text": "Terus kenapa dari tadi kamu teriak terus?!"},
+        {"do": "wait", "time": 0.8},
+        {"do": "zoom", "value": 1.9},
+        {"do": "wait", "time": 0.4},
+        {"do": "say", "who": "Gema", "text": "...Karena cuma itu yang aku bisa."},
+        {"do": "say", "who": "Gema", "text": "Aku muncul sejak kamu janji ke Pakde. Sejak itu, aku yang bikin kamu belajar sampai subuh. Aku yang bikin kamu juara terus."},
+        {"do": "say", "who": "Gema", "text": "Tiap ada yang kerasa bahaya, aku bunyi duluan. Biar kamu siap."},
+        {"do": "say", "who": "Gema", "text": "Tapi di ruang ujian itu, aku membunyikan tanda bahaya sekeras-kerasnya, kayak kamu lagi berdiri di tepi jurang. Padahal di depanmu cuma ada lembar soal."},
+        {"do": "event", "name": "musik:Tema_Gema"},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Jadi kamu... rasa takutku sendiri."},
+        {"do": "say", "who": "Gema", "text": "Iya. Aku cuma pengin kamu selamat. Tapi aku sering ketakutan duluan, padahal belum tentu ada bahaya.", "locked": true},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Dan aku malah sibuk ngusir kamu."},
+        {"do": "say", "who": "Gema", "text": "Makin kamu usir, aku makin panik. Makin kencang juga."},
+        {"do": "say", "who": "Gema", "text": "Kalau kamu berhenti lari, aku nggak perlu ngejar."},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "Rein", "text": "...Oke. Aku nggak akan ngusir kamu lagi."},
+        {"do": "say", "who": "Rein", "text": "Tapi kamu juga jangan teriak terus. Kalau takut, bilang pelan-pelan. Nanti kita cek bareng: beneran bahaya, atau cuma perasaan."},
+        {"do": "say", "who": "Gema", "text": "...Oke. Pelan-pelan."},
+        {"do": "zoom", "value": 0},
+        {"do": "say", "who": "Rein", "text": "Tapi tetap aja. Tanpa pasak, aku naik pakai apa?"},
+        {"do": "say", "who": "Gema", "text": "Pegangan ke aku. Kalau di udara kamu kehabisan tenaga, aku dorong sekali lagi."},
+        {"do": "wait", "time": 0.6},
+        {"do": "actorFade", "id": "gema_terang", "to": 1, "time": 1.5},
+        {"do": "actorFade", "id": "gema_gelap", "to": 0, "time": 0.3},
+        {"do": "flash", "time": 0.6},
+        {"do": "fade", "to": 0, "time": 1.5},
+        {"do": "event", "name": "flag:dash_kedua"},
+        {"do": "event", "name": "sfx:starGet"},
+        {"do": "notice", "header": "Kemampuan baru: Dash Kedua", "text": "Pasakmu hilang, tapi Gema membantumu melesat sekali lagi di udara."},
+        {"do": "wait", "time": 1.5},
+        {"do": "actorFade", "id": "gema_terang", "to": 0, "time": 1.5}
+      ]
+    },
+    {
+      "id": "b4_pendakian",
+      "type": "dialog",
+      "steps": [
+        {"do": "say", "who": "Gema", "text": "Kakimu masih gemetar."},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Iya. Tapi tadi kamu bilang aku nggak bakal kuat sampai sejauh ini. Buktinya aku masih naik."},
+        {"do": "say", "who": "Gema", "text": "...Tebakanku meleset."},
+        {"do": "say", "who": "Rein", "mood": "tekad", "text": "Kita cek lagi di puncak."}
+      ]
+    },
+    {
+      "id": "b4_fajar",
+      "type": "dialog",
+      "steps": [
+        {"do": "say", "who": "", "text": "Langit di timur mulai memucat. Angin di punggung gunung menusuk sampai ke tulang."},
+        {"do": "say", "who": "Rein", "mood": "tekad", "text": "Sebentar lagi fajar. Puncaknya tinggal sedikit."},
+        {"do": "say", "who": "Gema", "text": "Kalau di atas ternyata nggak ada apa-apa, gimana?"},
+        {"do": "say", "who": "Rein", "text": "Lihat aja dulu. Kali ini aku nggak mau nebak-nebak."}
+      ]
+    },
+    {
+      "id": "epilog",
+      "type": "cutscene",
+      "steps": [
+        {"do": "fade", "to": 1, "time": 0.6},
+        {"do": "wait", "time": 0.4},
+        {"do": "event", "name": "chapter:5"},
+        {"do": "card", "text": "Puncak Gunung Sauh. Fajar."},
+        {"do": "event", "name": "musik:Piano_Fajar"},
+        {"do": "teleport", "x": 826, "y": 129},
+        {"do": "fade", "to": 0, "time": 2.0},
+        {"do": "walk", "x": 831.5},
+        {"do": "wait", "time": 1.5},
+        {"do": "camera", "x": 838, "y": 138},
+        {"do": "wait", "time": 2.4},
+        {"do": "cameraFollow"},
+        {"do": "wait", "time": 0.6},
+        {"do": "say", "who": "Rein", "mood": "kaget", "text": "Hah... ternyata cuma legenda. Nggak ada batu ajaib. Nggak ada apa-apa di puncak ini."},
+        {"do": "actorFade", "id": "gema_puncak", "to": 1, "time": 1.2},
+        {"do": "say", "who": "Gema", "text": "Kecewa?"},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Rein", "text": "Nggak juga. Mbah Sum benar. Beban itu nggak bisa ditinggal di sini."},
+        {"do": "wait", "time": 0.6},
+        {"do": "shake", "value": 0.04, "time": 0.5},
+        {"do": "event", "name": "musik:senyap"},
+        {"do": "say", "who": "", "text": "Ponsel Rein bergetar lagi. Ibu."},
+        {"do": "say", "who": "Gema", "text": "...Mau kamu tolak lagi?"},
+        {"do": "reflection", "id": "refleksi_4"},
+        {"do": "zoom", "value": 1.8},
+        {"do": "say", "who": "Rein", "mood": "cemas", "text": "Nggak. Kali ini aku angkat."},
+        {"do": "phone", "who": "Ibu", "name": "angkat", "time": 3},
+        {"do": "say", "who": "Rein", "text": "Halo, Bu... iya, aku baik. Bu, aku mau cerita. Soal kuliah."},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Rein", "text": "Aku udah nggak kuliah sejak semester lalu, Bu. Beasiswaku dicabut."},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Maaf aku bohong terus. Maaf juga... soal cincin Bapak."},
+        {"do": "wait", "time": 1.5},
+        {"do": "say", "who": "Ibu", "text": "...Ya Allah, Nak. Kenapa nggak cerita dari dulu?"},
+        {"do": "say", "who": "Ibu", "text": "Cincin itu cuma barang. Yang Bapak titipin ke Ibu itu kamu, bukan cincinnya."},
+        {"do": "say", "who": "Ibu", "text": "Ibu nggak marah. Ibu cuma sedih kamu nanggung sendirian."},
+        {"do": "say", "who": "Ibu", "text": "Kamu di mana sekarang? Suaramu kayak di tempat tinggi."},
+        {"do": "say", "who": "Rein", "text": "Di Gunung Sauh, Bu. Tadinya aku mau ninggalin semua bebanku di puncak."},
+        {"do": "say", "who": "Ibu", "text": "Ya Allah, Nak. Turun pelan-pelan, ya. Ibu tunggu di rumah."},
+        {"do": "say", "who": "Ibu", "text": "Pulang dulu. Nanti kita pikirkan bareng-bareng."},
+        {"do": "say", "who": "Rein", "text": "...Iya, Bu."},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Kukira Ibu bakal marah besar. Ternyata dugaanku salah."},
+        {"do": "event", "name": "musik:"},
+        {"do": "message", "header": "Nala", "text": "kak!! kata ibu kakak mau pulang?? aku kangennn"},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Iya, La. Kakak pulang."},
+        {"do": "zoom", "value": 0},
+        {"do": "wait", "time": 1.0},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "say", "who": "Gema", "text": "Ternyata nggak separah yang kubayangin, ya."},
+        {"do": "say", "who": "Rein", "text": "Iya. Kita berdua kebanyakan mikir."},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "Rein", "text": "Tujuh tahun aku kira janji ke Pakde artinya nggak boleh salah sedikit pun."},
+        {"do": "say", "who": "Rein", "mood": "menangis", "text": "Padahal Ibu nggak pernah minta itu. Aku sendiri yang nambahin."},
+        {"do": "wait", "time": 0.8},
+        {"do": "shake", "value": 0.03, "time": 0.6},
+        {"do": "zoom", "value": 2.2},
+        {"do": "event", "name": "pose:menangis"},
+        {"do": "event", "name": "musik:Sedih_Kenangan"},
+        {"do": "say", "who": "", "text": "Untuk pertama kalinya sejak hari pemakaman itu, Rein menangis."},
+        {"do": "wait", "time": 2.0},
+        {"do": "say", "who": "", "text": "Gema tidak berteriak. Ia hanya berdiri di samping Rein dan menemaninya."},
+        {"do": "zoom", "value": 0},
+        {"do": "wait", "time": 1.0},
+        {"do": "message", "header": "Bagas", "who": "Rein", "text": "gas, aku sudah sampai di atas"},
+        {"do": "message", "header": "Bagas", "text": "yang bener?? keren banget, rein! turun hati-hati ya. kapan-kapan kita ngobrol lagi"},
+        {"do": "say", "who": "Rein", "mood": "bahagia", "text": "Nanti aku mampir ke warung Mbah Sum. Mau minta maaf soal pasaknya, sekalian bilang makasih."},
+        {"do": "say", "who": "Gema", "text": "Mbah pasti ngerti. Pasak itu udah nolong kamu."},
+        {"do": "event", "name": "pose:"},
+        {"do": "walk", "x": 835.2},
+        {"do": "say", "who": "", "text": "Batu di puncak penuh coretan, sama seperti di Candi Tua. Rein menorehkan satu kalimat di sana:"},
+        {"do": "say", "who": "", "text": "\"Aku turun membawa bebanku, tapi tidak sendirian. - R\""},
+        {"do": "say", "who": "", "text": "Di sebelahnya, Rein menggores tanda silang kecil. Sama seperti di Candi Tua."},
+        {"do": "say", "who": "Rein", "text": "Janjiku di candi udah kutepati. Aku nggak lari lagi."},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Aku belum sembuh. Tapi aku udah berhenti pura-pura."},
+        {"do": "wait", "time": 1.0},
+        {"do": "fade", "to": 1, "time": 1.5},
+        {"do": "card", "text": "Dua hari kemudian.\nWarung Mbah Sum."},
+        {"do": "teleport", "x": -223, "y": 23},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "face", "id": "mbah", "value": -1},
+        {"do": "cameraFollow"},
+        {"do": "zoom", "value": 1.6},
+        {"do": "fade", "to": 0, "time": 1.5},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Mbah Sum", "text": "Lho, Nak. Sudah turun? Mbah kira kamu menginap di atas."},
+        {"do": "say", "who": "Rein", "mood": "sedih", "text": "Mbah... maaf. Pasak almarhum suami Mbah hilang di tebing. Tanahnya ambrol waktu aku berdiri di pinggir."},
+        {"do": "wait", "time": 1.0},
+        {"do": "say", "who": "Mbah Sum", "text": "Hilang di tebing, ya."},
+        {"do": "say", "who": "Mbah Sum", "text": "Pasak itu dibuat supaya orang nggak jatuh. Kalau pasaknya ketinggalan di sana dan kamu pulang selamat, ya tugasnya sudah selesai."},
+        {"do": "say", "who": "Rein", "text": "Mbah benar. Bebanku nggak bisa ditinggal di puncak."},
+        {"do": "say", "who": "Rein", "mood": "bahagia", "text": "Aku udah telepon Ibu, Mbah. Udah kuceritain semuanya."},
+        {"do": "say", "who": "Mbah Sum", "text": "Nah, itu dia. Itu lebih berat daripada naik gunung, Nak."},
+        {"do": "say", "who": "Mbah Sum", "text": "Duduk dulu. Mbah bikinkan teh. Kali ini kamu yang bercerita, Mbah yang mendengarkan."},
+        {"do": "say", "who": "Rein", "text": "...Iya, Mbah."},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "", "text": "Di warung itu, Rein akhirnya menyelesaikan kalimat yang dulu ia tahan."},
+        {"do": "wait", "time": 1.0},
+        {"do": "zoom", "value": 0},
+        {"do": "fade", "to": 1, "time": 1.5},
+        {"do": "card", "text": "Beberapa minggu kemudian."},
+        {"do": "teleport", "x": 819.8, "y": 3},
+        {"do": "face", "id": "rein", "value": 1},
+        {"do": "face", "id": "gema_konseling", "value": -1},
+        {"do": "camera", "x": 821, "y": 4.6},
+        {"do": "zoom", "value": 2},
+        {"do": "fade", "to": 0, "time": 1.5},
+        {"do": "wait", "time": 1.2},
+        {"do": "say", "who": "Gema", "text": "Deg-degan?"},
+        {"do": "say", "who": "Rein", "mood": "lega", "text": "Banget. Tapi nggak apa-apa."},
+        {"do": "say", "who": "Gema", "text": "Aku temani, ya."},
+        {"do": "say", "who": "Rein", "text": "Iya. Kamu boleh ikut, asal jangan teriak."},
+        {"do": "shake", "value": 0.03, "time": 0.6},
+        {"do": "wait", "time": 0.8},
+        {"do": "event", "name": "sfx:door"},
+        {"do": "actorFade", "id": "cahaya_pintu", "to": 1, "time": 1.0},
+        {"do": "actorFade", "id": "pintu", "to": 0, "time": 0.6},
+        {"do": "wait", "time": 0.8},
+        {"do": "say", "who": "Konselor", "text": "Rein, ya? Silakan masuk."},
+        {"do": "walk", "x": 821.6},
+        {"do": "wait", "time": 0.8},
+        {"do": "fade", "to": 1, "time": 1.5},
+        {"do": "event", "name": "musik:Harapan_Akhir"},
+        {"do": "card", "text": "<size=95%>Rasa cemas itu wajar. Yang bisa kamu latih adalah cara menghadapinya.</size>\n\n<size=72%>Empat hal yang sudah kamu latih:\n1. Mengenali pikiran otomatis, lalu memeriksa buktinya.\n2. Menyadari bahwa menghindar membuat rasa takut bertahan lebih lama.\n3. Memahami reaksi tubuh saat panik dan menenangkannya dengan napas pelan.\n4. Menghadapi ketakutan untuk menguji apakah ramalan itu benar.\n\nKalau kecemasan terasa terlalu berat atau mengganggu keseharianmu, ceritakan kepada orang yang kamu percaya atau tenaga profesional seperti psikolog.</size>\n\n<size=95%><b>Meminta bantuan bukan tanda lemah.</b></size>"},
+        {"do": "wait", "time": 0.8},
+        {"do": "card", "text": "<size=140%><b>R E I N</b></size>\n\n<size=70%>Font BoldPixels oleh YukiPixels (CC BY-SA 4.0)\nMusik: MakotoHiramatsu (North Sea, CC BY 4.0) · MouthlessGames (CC BY 3.0)\nPiano theme: Tcarisland, Alexandr Zhelanov, migfus20, LSAo, Zander Noriega, Extenz, Ruskerdax (CC BY 4.0)\nTAD · Kistol (CC0)\nSuasana alam: Antoinemax (CC BY 4.0) · WuxiaScrub · rubberduck · artisticdude (CC0)\nEfek & suara: Kenney · Ecrivain · KanekiZLF · Ylmir · DRAGON-STUDIO (Pixabay) · SoundShelfST\nSuara Catatan Rein: suara AI (VoxCPM2)\nProperti, petak & latar: dibuat di Aseprite\nTerinspirasi oleh Celeste (Maddy Makes Games)</size>\n\n<size=80%>Terima kasih telah bermain.</size>"},
+        {"do": "event", "name": "ending"}
+      ]
+    }
+  ],
+  "whispers": [
+    {
+      "id": "b4_pelan",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Pelan-pelan. Kamu udah capek."
+        }
+      ]
+    },
+    {
+      "id": "b4_jatuh",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Aku cuma nggak mau kamu jatuh lagi."
+        }
+      ]
+    },
+    {
+      "id": "b4_dengar",
+      "lines": [
+        {
+          "who": "Gema",
+          "text": "Sekali-sekali dengerin aku, kenapa sih?"
+        }
+      ]
+    },
+    {
+      "id": "b4_takut",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Masih takut. Tapi tetap naik."
+        }
+      ]
+    },
+    {
+      "id": "b4_pijakan",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Sedikit lagi."
+        }
+      ]
+    },
+    {
+      "id": "b4_sempurna",
+      "lines": [
+        {
+          "who": "Rein",
+          "text": "Nggak harus sempurna."
+        }
+      ]
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refleksi_4",
+      "number": 4,
+      "title": "Menghadapi, Bukan Menghindari",
+      "text": "Rasa takut bisa mengecil kalau kita menghadapinya sedikit demi sedikit, bukan menunggu sampai takutnya hilang. Saat menghadapi, kita sekaligus menguji ramalan kita sendiri: apakah yang ditakutkan benar-benar terjadi? Setelahnya, perhatikan hasilnya dan hargai dirimu karena sudah berani mencoba. Kalau terasa terlalu berat, kamu tidak harus melakukannya sendirian.",
+      "situation": {
+        "who": "Gema",
+        "text": "Itu Ibu. Kalau diangkat, Ibu pasti marah besar. Tolak aja."
+      },
+      "question": "Ibu menelepon. Kata Gema, Ibu pasti marah besar kalau teleponnya diangkat.\nApa yang Rein lakukan?",
+      "options": [
+        {
+          "text": "\"Tolak aja lagi. Besok-besok aja.\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Lega sih. Tapi besok aku bakal ngomong hal yang sama, lho."
+        },
+        {
+          "text": "\"Angkat. Biar ketahuan tebakanku bener atau nggak.\"",
+          "correct": true,
+          "who": "Rein",
+          "feedback": "Takut sih. Tapi kalau nggak dicoba, aku nggak bakal pernah tahu."
+        },
+        {
+          "text": "\"Nanti aja, kalau udah nggak takut sama sekali.\"",
+          "correct": false,
+          "who": "Gema",
+          "feedback": "Nunggu nggak takut sama sekali? Itu bisa nggak pernah datang."
+        }
+      ]
+    }
+  ]
+}

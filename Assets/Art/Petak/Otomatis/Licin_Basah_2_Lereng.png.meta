@@ -1,0 +1,2571 @@
+fileFormatVersion: 2
+guid: 198161023b134dfc8153d45db0d72f35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4780115854127413419
+    second: Batu_2_Lereng_0
+  - first:
+      213: 463559120621049094
+    second: Batu_2_Lereng_1
+  - first:
+      213: 6134770674026888112
+    second: Batu_2_Lereng_16
+  - first:
+      213: 8620896623843689814
+    second: Batu_2_Lereng_17
+  - first:
+      213: 8106518420609718358
+    second: Batu_2_Lereng_18
+  - first:
+      213: 2677919005398025506
+    second: Batu_2_Lereng_19
+  - first:
+      213: 4325822643244843456
+    second: Batu_2_Lereng_20
+  - first:
+      213: 2761263034428544880
+    second: Batu_2_Lereng_21
+  - first:
+      213: 1056819886901977412
+    second: Batu_2_Lereng_22
+  - first:
+      213: -3812101175444271237
+    second: Batu_2_Lereng_23
+  - first:
+      213: -8395339013053242103
+    second: Batu_2_Lereng_24
+  - first:
+      213: 6613558545757712488
+    second: Batu_2_Lereng_25
+  - first:
+      213: 4796667930492706866
+    second: Batu_2_Lereng_26
+  - first:
+      213: -5590745144791808193
+    second: Batu_2_Lereng_27
+  - first:
+      213: -2396800756311077194
+    second: Batu_2_Lereng_28
+  - first:
+      213: -7336944837361902741
+    second: Batu_2_Lereng_29
+  - first:
+      213: -5828023959597129340
+    second: Batu_2_Lereng_30
+  - first:
+      213: -2191325804248791328
+    second: Batu_2_Lereng_31
+  - first:
+      213: 2853806542699815557
+    second: Batu_2_Lereng_32
+  - first:
+      213: -3397424982830086016
+    second: Batu_2_Lereng_33
+  - first:
+      213: -6594886700965916849
+    second: Batu_2_Lereng_34
+  - first:
+      213: -241270270091615196
+    second: Batu_2_Lereng_35
+  - first:
+      213: 6186788744670939261
+    second: Batu_2_Lereng_36
+  - first:
+      213: 6942943878696384718
+    second: Batu_2_Lereng_37
+  - first:
+      213: 2109921527221372168
+    second: Batu_2_Lereng_38
+  - first:
+      213: -6147039129349954156
+    second: Batu_2_Lereng_39
+  - first:
+      213: -9196953370565848499
+    second: Batu_2_Lereng_40
+  - first:
+      213: 6511111481243607282
+    second: Batu_2_Lereng_41
+  - first:
+      213: -8632703028262641259
+    second: Batu_2_Lereng_42
+  - first:
+      213: 5818947246752046486
+    second: Batu_2_Lereng_43
+  - first:
+      213: -1243316343185124196
+    second: Batu_2_Lereng_44
+  - first:
+      213: 7618437802968404745
+    second: Batu_2_Lereng_45
+  - first:
+      213: -4675649158985198467
+    second: Batu_2_Lereng_46
+  - first:
+      213: -3857769681116152940
+    second: Batu_2_Lereng_47
+  - first:
+      213: -7005480604830604080
+    second: Batu_2_Lereng_48
+  - first:
+      213: -1981317501116506627
+    second: Batu_2_Lereng_49
+  - first:
+      213: -524988434437399669
+    second: Batu_2_Lereng_50
+  - first:
+      213: 1492208720596599915
+    second: Batu_2_Lereng_51
+  - first:
+      213: -7620310780915062237
+    second: Batu_2_Lereng_52
+  - first:
+      213: -9201481672311082393
+    second: Batu_2_Lereng_53
+  - first:
+      213: 6007953365443902574
+    second: Batu_2_Lereng_54
+  - first:
+      213: -6534742161469448958
+    second: Batu_2_Lereng_55
+  - first:
+      213: -200404017825390030
+    second: Batu_2_Lereng_56
+  - first:
+      213: 6725189775094392941
+    second: Batu_2_Lereng_57
+  - first:
+      213: -404099806447381325
+    second: Batu_2_Lereng_58
+  - first:
+      213: -1123085165672488566
+    second: Batu_2_Lereng_59
+  - first:
+      213: -2062118547640300587
+    second: Batu_2_Lereng_60
+  - first:
+      213: 538396548862501697
+    second: Batu_2_Lereng_61
+  - first:
+      213: -5257662788070917227
+    second: Batu_2_Lereng_62
+  - first:
+      213: -6596432947594237681
+    second: Batu_2_Lereng_63
+  - first:
+      213: 1280091129583286068
+    second: Batu_2_Lereng_64
+  - first:
+      213: 4767020658076109833
+    second: Batu_2_Lereng_65
+  - first:
+      213: 2772703015610491959
+    second: Batu_2_Lereng_66
+  - first:
+      213: 2223714245357486650
+    second: Batu_2_Lereng_67
+  - first:
+      213: 3204691123649655277
+    second: Batu_2_Lereng_68
+  - first:
+      213: -2358104144928939445
+    second: Batu_2_Lereng_69
+  - first:
+      213: 15453994261702372
+    second: Batu_2_Lereng_70
+  - first:
+      213: 6035060405059322273
+    second: Batu_2_Lereng_71
+  - first:
+      213: 7080232589111288441
+    second: Batu_2_Lereng_72
+  - first:
+      213: -4678852156721722569
+    second: Batu_2_Lereng_73
+  - first:
+      213: -8582772630002223934
+    second: Batu_2_Lereng_74
+  - first:
+      213: 1015715739657901984
+    second: Batu_2_Lereng_75
+  - first:
+      213: -2742047022011417954
+    second: Batu_2_Lereng_76
+  - first:
+      213: 4532318550451474559
+    second: Batu_2_Lereng_77
+  - first:
+      213: 5739736627256171465
+    second: Batu_2_Lereng_78
+  - first:
+      213: -4802813716160787633
+    second: Batu_2_Lereng_79
+  - first:
+      213: -636579972510566000
+    second: Batu_2_Lereng_80
+  - first:
+      213: -4292868402004835596
+    second: Batu_2_Lereng_81
+  - first:
+      213: 9213906353812336251
+    second: Batu_2_Lereng_82
+  - first:
+      213: 1936248565582127572
+    second: Batu_2_Lereng_83
+  - first:
+      213: 224728130448764103
+    second: Batu_2_Lereng_84
+  - first:
+      213: 6789758752241588769
+    second: Batu_2_Lereng_85
+  - first:
+      213: 5227192636732570247
+    second: Batu_2_Lereng_86
+  - first:
+      213: 1544673861960654868
+    second: Batu_2_Lereng_87
+  - first:
+      213: 4893070650680063460
+    second: Batu_2_Lereng_88
+  - first:
+      213: 2192122984111099787
+    second: Batu_2_Lereng_89
+  - first:
+      213: -7201711001099545170
+    second: Batu_2_Lereng_90
+  - first:
+      213: 5554019566700503710
+    second: Batu_2_Lereng_91
+  - first:
+      213: 7027775830698569247
+    second: Batu_2_Lereng_92
+  - first:
+      213: -9133917618345130243
+    second: Batu_2_Lereng_93
+  - first:
+      213: 712567831755239787
+    second: Batu_2_Lereng_94
+  - first:
+      213: 5616787139647042345
+    second: Batu_2_Lereng_95
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Batu_2_Lereng_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557c581f4fd99adb0800000000000000
+      internalID: -4780115854127413419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_1
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605920d6094ee6600800000000000000
+      internalID: 463559120621049094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_2
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e4511d2c15b8e70800000000000000
+      internalID: 9118471767715040872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_3
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6ce1daa0ab23c80800000000000000
+      internalID: -8344402604547193184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b04022287a38c480800000000000000
+      internalID: -8878782377717907279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404b6bedaf11963b0800000000000000
+      internalID: -5518860099189820412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_6
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9fbf35f17927a20800000000000000
+      internalID: 3058673257746790829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_7
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 22
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff4e8ccfa86f5180800000000000000
+      internalID: -9124459215768891405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e593b87fb095e230800000000000000
+      internalID: 3667496623601325536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387611b46b3255110800000000000000
+      internalID: 1248943737515632515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_10
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbfe69592159be10800000000000000
+      internalID: 2213889929865264083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 42
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c26c7bdb14a8f90800000000000000
+      internalID: -6950670791805096898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_12
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9687574a5e85a92d0800000000000000
+      internalID: -3271204436001326999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d23402e79fa93f50800000000000000
+      internalID: 6861708574142509779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_14
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64b01ce0b9706480800000000000000
+      internalID: -8907986262157118356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a174a35f9af4b20800000000000000
+      internalID: 3120899937500863122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_16
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb3bd3bc65132550800000000000000
+      internalID: 6134770674026888112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_17
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655419dcdc393a770800000000000000
+      internalID: 8620896623843689814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_18
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6585a99ad83208070800000000000000
+      internalID: 8106518420609718358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_19
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 82
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225440ea521e92520800000000000000
+      internalID: 2677919005398025506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c143fb56c8680c30800000000000000
+      internalID: 4325822643244843456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_21
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077d78a991af15620800000000000000
+      internalID: 2761263034428544880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_22
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4416c5e76149aae00800000000000000
+      internalID: 1056819886901977412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 102
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f8bc5ad22b81bc0800000000000000
+      internalID: -3812101175444271237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905abf5e5a3cd7b80800000000000000
+      internalID: -8395339013053242103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860332d057418cb50800000000000000
+      internalID: 6613558545757712488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230a686a110319240800000000000000
+      internalID: 4796667930492706866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_27
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 122
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37c1fe69eea962b0800000000000000
+      internalID: -5590745144791808193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bec0b2396adcbed0800000000000000
+      internalID: -2396800756311077194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_29
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b58601b8fed2a90800000000000000
+      internalID: -7336944837361902741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4816fb14613be1fa0800000000000000
+      internalID: -5828023959597129340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_31
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 142
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e68a9a8ac8d691e0800000000000000
+      internalID: -2191325804248791328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_32
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582ee433ee1ca9720800000000000000
+      internalID: 2853806542699815557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_33
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088006b7afbe9d0d0800000000000000
+      internalID: -3397424982830086016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_34
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f8af69c714a74a0800000000000000
+      internalID: -6594886700965916849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 162
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424a358b7f5d6acf0800000000000000
+      internalID: -241270270091615196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d780f729593ebd550800000000000000
+      internalID: 6186788744670939261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8bb212caa4a5060800000000000000
+      internalID: 6942943878696384718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_38
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805cafd3372f74d10800000000000000
+      internalID: 2109921527221372168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_39
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 182
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4956ba2fa7451baa0800000000000000
+      internalID: -6147039129349954156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_40
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42579313abdd5080800000000000000
+      internalID: -9196953370565848499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_41
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f02e74156d1c5a50800000000000000
+      internalID: 6511111481243607282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_42
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59167f4755a723880800000000000000
+      internalID: -8632703028262641259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 202
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d9469d0bd01c050800000000000000
+      internalID: 5818947246752046486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_44
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94530d8f5adebee0800000000000000
+      internalID: -1243316343185124196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_45
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903d65d41d02ab960800000000000000
+      internalID: 7618437802968404745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_46
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d745550dcd1cc1fb0800000000000000
+      internalID: -4675649158985198467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_47
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 222
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bbcc31ae2767ac0800000000000000
+      internalID: -3857769681116152940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4ee2ca18887ce90800000000000000
+      internalID: -7005480604830604080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd9faeea32f084e0800000000000000
+      internalID: -1981317501116506627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_50
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b9b26eccdd6b8f0800000000000000
+      internalID: -524988434437399669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_51
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 242
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6486e1ece365b410800000000000000
+      internalID: 1492208720596599915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_52
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a6a7908b73f3690800000000000000
+      internalID: -7620310780915062237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_53
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76271aaab25cd4080800000000000000
+      internalID: -9201481672311082393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c756e11c9806350800000000000000
+      internalID: 6007953365443902574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 262
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d58de60aeef45a0800000000000000
+      internalID: -6534742161469448958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_56
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232e4f98b95083df0800000000000000
+      internalID: -200404017825390030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_57
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d682797087ca45d50800000000000000
+      internalID: 6725189775094392941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_58
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b456e6fd59546af0800000000000000
+      internalID: -404099806447381325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_59
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 282
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81a49ffdfff960f0800000000000000
+      internalID: -1123085165672488566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbc7234b12e163e0800000000000000
+      internalID: -2062118547640300587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_61
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143ee330fc4c87700800000000000000
+      internalID: 538396548862501697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_62
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b3e30fc870907b0800000000000000
+      internalID: -5257662788070917227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_63
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 302
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0966fdfe23c474a0800000000000000
+      internalID: -6596432947594237681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_64
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437b0f2a91cc3c110800000000000000
+      internalID: 1280091129583286068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_65
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c4391280cd72240800000000000000
+      internalID: 4767020658076109833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_66
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7342e19c3be9a7620800000000000000
+      internalID: 2772703015610491959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_67
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 322
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32428c03583cde10800000000000000
+      internalID: 2223714245357486650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_68
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de13cf70999597c20800000000000000
+      internalID: 3204691123649655277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_69
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42622226c4564fd0800000000000000
+      internalID: -2358104144928939445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_70
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6645e6357e63000800000000000000
+      internalID: 15453994261702372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_71
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a106999677d0c350800000000000000
+      internalID: 6035060405059322273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_72
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9726f11f60a024260800000000000000
+      internalID: 7080232589111288441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_73
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b080ac0c0611fb0800000000000000
+      internalID: -4678852156721722569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_74
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4b5c834cdd3e880800000000000000
+      internalID: -8582772630002223934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_75
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 362
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7151f651c881e00800000000000000
+      internalID: 1015715739657901984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_76
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a779fe2ca42f9d0800000000000000
+      internalID: -2742047022011417954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_77
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70d29855b706ee30800000000000000
+      internalID: 4532318550451474559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_78
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb17e35d04a7af40800000000000000
+      internalID: 5739736627256171465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_79
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 382
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bccdd1f5af85db0800000000000000
+      internalID: -4802813716160787633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_80
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099316343e96a27f0800000000000000
+      internalID: -636579972510566000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_81
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2c007deeaac64c0800000000000000
+      internalID: -4292868402004835596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_82
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ee2bce20f5edf70800000000000000
+      internalID: 9213906353812336251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_83
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 402
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1e16ccfcfeeda10800000000000000
+      internalID: 1936248565582127572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_84
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ccaf624b056e1300800000000000000
+      internalID: 224728130448764103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_85
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12a95f98c911a3e50800000000000000
+      internalID: 6789758752241588769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_86
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a7bfc1208ba8840800000000000000
+      internalID: 5227192636732570247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_87
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 422
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410eef381b8cf6510800000000000000
+      internalID: 1544673861960654868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_88
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5bcaa05dda7e340800000000000000
+      internalID: 4893070650680063460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_89
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f49eb5d3cfb6e10800000000000000
+      internalID: 2192122984111099787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_90
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5507430026e0c90800000000000000
+      internalID: -7201711001099545170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_91
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 442
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92a0c49e57d31d40800000000000000
+      internalID: 5554019566700503710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_92
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e2ddd12eca78160800000000000000
+      internalID: 7027775830698569247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_93
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df64bd6d15ecd3180800000000000000
+      internalID: -9133917618345130243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_94
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61342aeaac83e900800000000000000
+      internalID: 712567831755239787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Batu_2_Lereng_95
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 462
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923f4adf426d2fd40800000000000000
+      internalID: 5616787139647042345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Batu_2_Lereng_0: -4780115854127413419
+      Batu_2_Lereng_1: 463559120621049094
+      Batu_2_Lereng_10: 2213889929865264083
+      Batu_2_Lereng_11: -6950670791805096898
+      Batu_2_Lereng_12: -3271204436001326999
+      Batu_2_Lereng_13: 6861708574142509779
+      Batu_2_Lereng_14: -8907986262157118356
+      Batu_2_Lereng_15: 3120899937500863122
+      Batu_2_Lereng_16: 6134770674026888112
+      Batu_2_Lereng_17: 8620896623843689814
+      Batu_2_Lereng_18: 8106518420609718358
+      Batu_2_Lereng_19: 2677919005398025506
+      Batu_2_Lereng_2: 9118471767715040872
+      Batu_2_Lereng_20: 4325822643244843456
+      Batu_2_Lereng_21: 2761263034428544880
+      Batu_2_Lereng_22: 1056819886901977412
+      Batu_2_Lereng_23: -3812101175444271237
+      Batu_2_Lereng_24: -8395339013053242103
+      Batu_2_Lereng_25: 6613558545757712488
+      Batu_2_Lereng_26: 4796667930492706866
+      Batu_2_Lereng_27: -5590745144791808193
+      Batu_2_Lereng_28: -2396800756311077194
+      Batu_2_Lereng_29: -7336944837361902741
+      Batu_2_Lereng_3: -8344402604547193184
+      Batu_2_Lereng_30: -5828023959597129340
+      Batu_2_Lereng_31: -2191325804248791328
+      Batu_2_Lereng_32: 2853806542699815557
+      Batu_2_Lereng_33: -3397424982830086016
+      Batu_2_Lereng_34: -6594886700965916849
+      Batu_2_Lereng_35: -241270270091615196
+      Batu_2_Lereng_36: 6186788744670939261
+      Batu_2_Lereng_37: 6942943878696384718
+      Batu_2_Lereng_38: 2109921527221372168
+      Batu_2_Lereng_39: -6147039129349954156
+      Batu_2_Lereng_4: -8878782377717907279
+      Batu_2_Lereng_40: -9196953370565848499
+      Batu_2_Lereng_41: 6511111481243607282
+      Batu_2_Lereng_42: -8632703028262641259
+      Batu_2_Lereng_43: 5818947246752046486
+      Batu_2_Lereng_44: -1243316343185124196
+      Batu_2_Lereng_45: 7618437802968404745
+      Batu_2_Lereng_46: -4675649158985198467
+      Batu_2_Lereng_47: -3857769681116152940
+      Batu_2_Lereng_48: -7005480604830604080
+      Batu_2_Lereng_49: -1981317501116506627
+      Batu_2_Lereng_5: -5518860099189820412
+      Batu_2_Lereng_50: -524988434437399669
+      Batu_2_Lereng_51: 1492208720596599915
+      Batu_2_Lereng_52: -7620310780915062237
+      Batu_2_Lereng_53: -9201481672311082393
+      Batu_2_Lereng_54: 6007953365443902574
+      Batu_2_Lereng_55: -6534742161469448958
+      Batu_2_Lereng_56: -200404017825390030
+      Batu_2_Lereng_57: 6725189775094392941
+      Batu_2_Lereng_58: -404099806447381325
+      Batu_2_Lereng_59: -1123085165672488566
+      Batu_2_Lereng_6: 3058673257746790829
+      Batu_2_Lereng_60: -2062118547640300587
+      Batu_2_Lereng_61: 538396548862501697
+      Batu_2_Lereng_62: -5257662788070917227
+      Batu_2_Lereng_63: -6596432947594237681
+      Batu_2_Lereng_64: 1280091129583286068
+      Batu_2_Lereng_65: 4767020658076109833
+      Batu_2_Lereng_66: 2772703015610491959
+      Batu_2_Lereng_67: 2223714245357486650
+      Batu_2_Lereng_68: 3204691123649655277
+      Batu_2_Lereng_69: -2358104144928939445
+      Batu_2_Lereng_7: -9124459215768891405
+      Batu_2_Lereng_70: 15453994261702372
+      Batu_2_Lereng_71: 6035060405059322273
+      Batu_2_Lereng_72: 7080232589111288441
+      Batu_2_Lereng_73: -4678852156721722569
+      Batu_2_Lereng_74: -8582772630002223934
+      Batu_2_Lereng_75: 1015715739657901984
+      Batu_2_Lereng_76: -2742047022011417954
+      Batu_2_Lereng_77: 4532318550451474559
+      Batu_2_Lereng_78: 5739736627256171465
+      Batu_2_Lereng_79: -4802813716160787633
+      Batu_2_Lereng_8: 3667496623601325536
+      Batu_2_Lereng_80: -636579972510566000
+      Batu_2_Lereng_81: -4292868402004835596
+      Batu_2_Lereng_82: 9213906353812336251
+      Batu_2_Lereng_83: 1936248565582127572
+      Batu_2_Lereng_84: 224728130448764103
+      Batu_2_Lereng_85: 6789758752241588769
+      Batu_2_Lereng_86: 5227192636732570247
+      Batu_2_Lereng_87: 1544673861960654868
+      Batu_2_Lereng_88: 4893070650680063460
+      Batu_2_Lereng_89: 2192122984111099787
+      Batu_2_Lereng_9: 1248943737515632515
+      Batu_2_Lereng_90: -7201711001099545170
+      Batu_2_Lereng_91: 5554019566700503710
+      Batu_2_Lereng_92: 7027775830698569247
+      Batu_2_Lereng_93: -9133917618345130243
+      Batu_2_Lereng_94: 712567831755239787
+      Batu_2_Lereng_95: 5616787139647042345
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

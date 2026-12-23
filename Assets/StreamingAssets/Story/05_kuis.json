@@ -1,0 +1,40 @@
+{
+  "quiz": [
+    {
+      "id": "kuis_pikiran_otomatis",
+      "question": "Sebelum presentasi, Dina langsung berpikir \"Aku pasti gagal dan ditertawakan.\" Pikiran seperti ini sebaiknya dipahami sebagai...",
+      "options": [
+        { "text": "Pikiran otomatis yang terasa benar, padahal belum tentu fakta.", "correct": true },
+        { "text": "Fakta yang pasti terjadi karena Dina kurang persiapan.", "correct": false },
+        { "text": "Bukti bahwa Dina memang tidak cocok untuk presentasi.", "correct": false }
+      ]
+    },
+    {
+      "id": "kuis_menghindar",
+      "question": "Raka takut ditanya dosen, jadi ia terus bolos kelas. Apa yang paling mungkin terjadi pada rasa takutnya?",
+      "options": [
+        { "text": "Rasa takutnya hilang karena ia tidak perlu menghadapinya lagi.", "correct": false },
+        { "text": "Rasa takutnya bertahan karena tidak pernah diuji kebenarannya.", "correct": true },
+        { "text": "Rasa takutnya tetap sama karena bolos tidak ada hubungannya.", "correct": false }
+      ]
+    },
+    {
+      "id": "kuis_alarm_tubuh",
+      "question": "Saat cemas berat, jantung berdebar, napas pendek, dan tangan gemetar. Pernyataan yang paling tepat adalah...",
+      "options": [
+        { "text": "Itu tanda pasti ada masalah serius pada jantung.", "correct": false },
+        { "text": "Itu harus diredakan dengan menahan napas selama mungkin.", "correct": false },
+        { "text": "Itu alarm tubuh yang menakutkan, tapi tidak berbahaya dan akan mereda.", "correct": true }
+      ]
+    },
+    {
+      "id": "kuis_menghadapi",
+      "question": "Sinta yakin teman-temannya akan menertawakannya kalau ia bertanya di grup kelas, jadi ia selalu diam. Langkah yang paling membantu adalah...",
+      "options": [
+        { "text": "Terus diam sampai rasa takutnya hilang sendiri.", "correct": false },
+        { "text": "Mencoba bertanya sekali, lalu melihat apakah tebakannya benar terjadi.", "correct": true },
+        { "text": "Menghindari grup kelas supaya tidak perlu merasa cemas.", "correct": false }
+      ]
+    }
+  ]
+}
